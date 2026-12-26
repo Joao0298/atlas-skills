@@ -143,3 +143,6 @@ See:
 - tests/test_m2_2_static_audit.py
 
 **Disposition:** catalog coverage and static review are complete for this milestone. The two syntax patches are prepared but not applied to the third-party submodule. The two HIGH-risk findings require upstream remediation or isolation before those helpers are used with untrusted input. This is not a runtime security certification.
+
+
+M2.1 carry-forward: two additional HIGH operational concerns remain open in skill-comply (Bash without demonstrated OS-level sandboxing; npm/pip setup commands with scenario-controlled arguments). These are separate from the 18 M2.2 line-level indicators and are documented in m2.1/m2.1-manual-review.md.

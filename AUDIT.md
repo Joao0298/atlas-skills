@@ -87,3 +87,6 @@ Two Python syntax defects were confirmed. Minimal patches are stored in patches/
 After contextual review, 18 indicators remain: two HIGH and sixteen MEDIUM; no CRITICAL findings remain. The HIGH findings concern dynamic execution of caller-supplied Python source and shell=True for CLI-supplied server commands. The MEDIUM set includes filesystem cleanup calls and a fixed-command diagnostic helper. Findings are not proof of exploitability.
 
 Six unit tests for the Atlas static analyzer pass. No imported code, installer, dependency, or skill was executed. Runtime behavior, integration correctness, license compatibility, and exploitability remain outside this static milestone. See Muse/catalog/classification/m2.2/ for reports and evidence.
+
+
+The earlier M2.1 review also retains two additional HIGH operational concerns in skill-comply: Bash access without demonstrated OS-level sandboxing, and npm/pip setup commands accepting scenario-controlled arguments. These are separate from the 18 M2.2 line-level indicators and remain open. See Muse/catalog/classification/m2.1/m2.1-manual-review.md.
