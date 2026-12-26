@@ -1,7 +1,7 @@
 ---
 name: agent-orchestration
 description: Orchestrate agents at runtime with task routing, scheduling, parallel execution, aggregation, supervision, budgets, and recovery. Use for managed agent fleets.
-category: Database & Infrastructure
+category: Development & Programming
 ---
 
 # Agent Orchestration
