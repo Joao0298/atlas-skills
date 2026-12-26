@@ -63,7 +63,7 @@ and a safe test plan before production.
 
 | Skill | Priority | What it does |
 |---|---|---|
-| [`agent-evaluation-and-verification`](Muse/skills/agent-evaluation-and-verification/SKILL.md) | Core | Evaluate agents with golden cases, repeatability, regression tests, cost tracking, and evidence-based completion. |
+| `agent-evaluation-and-verification` | Deprecated alias | Use the canonical [agent-evaluation](Muse/skills/agent-evaluation/SKILL.md) skill. |
 | [`context-and-rag-knowledge-base`](Muse/skills/context-and-rag-knowledge-base/SKILL.md) | Core | Design context and RAG systems with provenance, domain separation, freshness, and high-signal retrieval. |
 
 ### Operations
