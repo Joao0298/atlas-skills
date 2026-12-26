@@ -1,0 +1,10 @@
+name: Skill request
+description: Request a new Atlas skill
+body:
+  - type: textarea
+    id: problem
+    attributes: {label: Problem, description: What manual process should this skill solve?}
+    validations: {required: true}
+  - type: textarea
+    id: evidence
+    attributes: {label: Evidence, description: How will we verify it works?}
