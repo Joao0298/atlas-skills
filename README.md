@@ -18,6 +18,19 @@ Created by **João Nunes**, Data Scientist and AI agent builder, from the **Atla
 
 **Correct delivery without rework, measured against cost. Evidence before “done.”**
 
+
+## What are these skills and how do you use them?
+
+A skill is a reusable procedure for an AI agent: when to trigger it, what steps to follow, what evidence proves completion, and where a human must approve before external effects. Think of it as an operating playbook, not a loose prompt.
+
+Use one in 4 steps:
+1. Pick the skill that matches your task in `Muse/skills/`.
+2. Read the full `SKILL.md` and copy it into Muse or your agent skills folder.
+3. Ask the agent to follow it on a small real task, adapting accounts, limits and gates.
+4. Verify the evidence it returns before publishing, spending, messaging or automating.
+
+Example: use `agent-evaluation` before trusting an agent, `n8n-workflow-patterns` before production automation, and `security-review` before exposing an API.
+
 ## Quickstart
 
 1. Choose a skill under [`Muse/skills/`](Muse/skills/).
