@@ -1,6 +1,6 @@
 # Muse — Atlas Skills
 
-![Skills](https://img.shields.io/badge/skills-34-0ea5e9)
+![Skill files](https://img.shields.io/badge/skill--files-34-0ea5e9)
 ![Language](https://img.shields.io/badge/repository-English-2563eb)
 ![Portuguese guide](https://img.shields.io/badge/guia-Portugu%C3%AAs-16a34a)
 ![PRs Welcome](https://img.shields.io/badge/PRs-welcome-f59e0b)
@@ -50,6 +50,8 @@ and a safe test plan before production.
 | 10 | [`security-review`](Muse/skills/security-review/SKILL.md) | Security audit |
 | 11 | [`supabase-postgres-best-practices`](Muse/skills/supabase-postgres-best-practices/SKILL.md) | Database |
 | 12 | [`writing-assistant`](Muse/skills/writing-assistant/SKILL.md) | Technical documentation |
+
+The repository currently contains **33 active skills plus one compatibility alias** for the consolidated evaluation skill. See [AUDIT.md](AUDIT.md) for scope and validation limits.
 
 ## Catalog by category
 
