@@ -230,3 +230,15 @@ The community catalog is a reference library, not an automatic activation of all
 ## Playbook
 
 The practical guide is available in English and Brazilian Portuguese: [Playbook index](Muse/playbook/README.md) · [English edition](Muse/playbook/PLAYBOOK.md) · [Português (Brasil)](Muse/playbook/PLAYBOOK.pt-BR.md).
+
+
+## Full catalog and code-audit evidence
+
+The upstream Muse catalog is preserved as a pinned submodule, separate from the 40 curated Atlas skills and one compatibility alias. All 3,500 catalog records are classified across eight focus areas. The M2.2 milestone statically inspected 1,019 code/config files and published per-skill coverage, syntax findings, contextual review, and reproducible syntax patches.
+
+- [Classification and catalog report](Muse/catalog/classification/classification-report.md)
+- [M2.2 audit report](Muse/catalog/classification/m2.2/m2.2-audit-report.md)
+- [M2.2 contextual manual review](Muse/catalog/classification/m2.2/m2.2-manual-review.md)
+- [Patch instructions](patches/README.md)
+
+Static review is not runtime certification. Imported skills remain inactive unless individually reviewed and explicitly selected.

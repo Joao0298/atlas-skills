@@ -1,0 +1,27 @@
+diff --git a/skills-imported/ui-design-system/scripts/design_token_generator.py b/skills-imported/ui-design-system/scripts/design_token_generator.py
+--- a/skills-imported/ui-design-system/scripts/design_token_generator.py
++++ b/skills-imported/ui-design-system/scripts/design_token_generator.py
+@@ -61,9 +61,7 @@
+                 },
+                 'warning': {
+                     'base': '#F59E0B',
+-                    'light': '#FBB
+-
+-D24',
++                    'light': '#FBBD24',
+                     'dark': '#D97706',
+                     'contrast': '#FFFFFF'
+                 },
+diff --git a/skills-imported/brenda-database/scripts/brenda_queries.py b/skills-imported/brenda-database/scripts/brenda_queries.py
+--- a/skills-imported/brenda-database/scripts/brenda_queries.py
++++ b/skills-imported/brenda-database/scripts/brenda_queries.py
+@@ -556,7 +556,7 @@
+                         activators.append({
+                             'name': activator,
+                             'type': 'metal ion' if '+' in activator else 'reducing agent' if 'dtt' in activator.lower() or 'mercapto' in activator.lower() else 'other',
+-                            'mechanism': 'allosteric' if 'allosteric' in commentary else 'cofactor' else 'unknown',
++                            'mechanism': 'allosteric' if 'allosteric' in commentary else 'cofactor' if '+' in activator else 'unknown',
+                             'organism': parsed.get('organism', ''),
+                             'ec_number': ec_number,
+                             'commentary': parsed.get('commentary', '')
+                         })

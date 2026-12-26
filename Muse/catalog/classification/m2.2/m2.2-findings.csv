@@ -1,0 +1,19 @@
+﻿skill,skill_path,file,line,rule,severity,evidence
+book-to-skill,skills-imported/book-to-skill/SKILL.md,skills-imported/book-to-skill/scripts/extract_document.py,189,filesystem_destructive_operation,MEDIUM,"os.unlink(name, **opener_kwargs)"
+book-to-skill,skills-imported/book-to-skill/SKILL.md,skills-imported/book-to-skill/scripts/skill_plugin_emitter.py,450,filesystem_destructive_operation,MEDIUM,shutil.rmtree(package_root)
+book-to-skill,skills-imported/book-to-skill/SKILL.md,skills-imported/book-to-skill/scripts/skill_plugin_emitter.py,467,filesystem_destructive_operation,MEDIUM,shutil.rmtree(package_root)
+deep-work,skills-imported/deep-work/SKILL.md,skills-imported/deep-work/scripts/focus_session_logger.py,77,filesystem_destructive_operation,MEDIUM,os.unlink(tmp)
+docx,skills-imported/docx/SKILL.md,skills-imported/docx/scripts/document.py,836,filesystem_destructive_operation,MEDIUM,shutil.rmtree(self.temp_dir)
+human-gate,skills-imported/human-gate/SKILL.md,skills-imported/human-gate/scripts/human_gate.py,500,filesystem_destructive_operation,MEDIUM,os.remove(path)
+human-gate,skills-imported/human-gate/SKILL.md,skills-imported/human-gate/scripts/human_gate.py,635,filesystem_destructive_operation,MEDIUM,"shutil.rmtree(work, ignore_errors=True)"
+notebooklm,skills-imported/notebooklm/SKILL.md,skills-imported/notebooklm/scripts/auth_manager.py,204,filesystem_destructive_operation,MEDIUM,shutil.rmtree(self.browser_state_dir)
+notebooklm,skills-imported/notebooklm/SKILL.md,skills-imported/notebooklm/scripts/cleanup_manager.py,173,filesystem_destructive_operation,MEDIUM,shutil.rmtree(path)
+performance-profiling,skills-imported/performance-profiling/SKILL.md,skills-imported/performance-profiling/scripts/lighthouse_audit.py,39,filesystem_destructive_operation,MEDIUM,os.unlink(output_path)
+post-training-grpo-rl-training,skills-imported/post-training-grpo-rl-training/SKILL.md,skills-imported/post-training-grpo-rl-training/examples/reward_functions_library.py,354,dynamic_code_execution,HIGH,"exec(code, exec_globals)"
+skill-comply,skills-imported/skill-comply/SKILL.md,skills-imported/skill-comply/scripts/runner.py,105,filesystem_destructive_operation,MEDIUM,shutil.rmtree(sandbox_dir)
+skill-security-auditor,skills-imported/skill-security-auditor/SKILL.md,skills-imported/skill-security-auditor/scripts/skill_security_auditor.py,942,filesystem_destructive_operation,MEDIUM,"shutil.rmtree(tmp_dir, ignore_errors=True)  # noqa: SEC-AUDITOR"
+skill-security-auditor,skills-imported/skill-security-auditor/SKILL.md,skills-imported/skill-security-auditor/scripts/skill_security_auditor.py,1070,filesystem_destructive_operation,MEDIUM,"shutil.rmtree(cleanup_dir, ignore_errors=True)  # noqa: SEC-AUDITOR"
+skill-security-auditor,skills-imported/skill-security-auditor/SKILL.md,skills-imported/skill-security-auditor/scripts/skill_security_auditor.py,954,filesystem_destructive_operation,MEDIUM,"shutil.rmtree(tmp_dir, ignore_errors=True)  # noqa: SEC-AUDITOR"
+taste-application,skills-imported/taste-application/SKILL.md,skills-imported/taste-application/scripts/tasteforge/workflow.py,272,filesystem_destructive_operation,MEDIUM,"os.unlink(temporary, dir_fd=parent_fd)"
+typescript-expert,skills-imported/typescript-expert/SKILL.md,skills-imported/typescript-expert/scripts/ts_diagnostic.py,16,subprocess_shell_true,MEDIUM,"result = subprocess.run(cmd, shell=True, capture_output=True, text=True)"
+webapp-testing,skills-imported/webapp-testing/SKILL.md,skills-imported/webapp-testing/scripts/with_server.py,69,subprocess_shell_true,HIGH,process = subprocess.Popen(

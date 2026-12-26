@@ -186,3 +186,15 @@ O catálogo é uma biblioteca de referência, não ativa automaticamente todas a
 ## Playbook / Guia de uso
 
 O guia prático do Atlas está organizado em duas edições: [Índice do playbook](Muse/playbook/README.md) · [English edition](Muse/playbook/PLAYBOOK.md) · [Português (Brasil)](Muse/playbook/PLAYBOOK.pt-BR.md).
+
+
+## Catálogo completo e auditoria de código
+
+O catálogo upstream do Muse é preservado como submódulo fixado em uma revisão específica, separado das 40 skills curadas do Atlas e de um alias de compatibilidade. Os 3.500 registros foram classificados em oito áreas. O marco M2.2 inspecionou estaticamente 1.019 arquivos de código/configuração e publicou cobertura por skill, erros de sintaxe, revisão contextual e patches reproduzíveis.
+
+- [Relatório de classificação e catálogo](Muse/catalog/classification/classification-report.md)
+- [Relatório de auditoria M2.2](Muse/catalog/classification/m2.2/m2.2-audit-report.md)
+- [Revisão manual contextual M2.2](Muse/catalog/classification/m2.2/m2.2-manual-review.md)
+- [Instruções dos patches](patches/README.md)
+
+A revisão estática não certifica o comportamento em execução. As skills importadas permanecem inativas até serem revisadas individualmente e selecionadas explicitamente.

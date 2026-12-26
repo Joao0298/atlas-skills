@@ -76,3 +76,14 @@ The repository includes an MIT license. That license can only be applied to mate
 The earlier audit covered the then-current Atlas-authored/curated skill set only. The upstream aicodedecode/awesome-muse-skills repository has since been inspected and added as a pinned Git submodule at commit 89322ddad41ddfe4ddcf2df9f62d092cd41b3fce. Its tree contains 3,500 SKILL.md files (907 original and 2,593 imported), while the upstream manifests list 907 and 2,560 respectively. The 33 extra imported files are nested variants; 96 names occur in both manifests.
 
 The imported manifest leaves 1,562 license values unspecified; some other entries refer to separate license files or identify proprietary terms. The upstream collection is therefore linked, not bulk relicensed or copied into Atlas-authored content. The 40 canonical Atlas skills plus one compatibility alias remain the active set. No upstream scripts or workflows were executed, and individual behavioral validation of the 3,500 skills remains out of scope. See Muse/catalog/UPSTREAM-SNAPSHOT.md.
+
+
+## Addendum — M2.2 full catalog code review (2026-12-26)
+
+The M2.2 audit now covers all 3,500 skill records in the pinned upstream catalog. It statically scanned 1,019 recognized code/config files across 272 skill folders; 3,228 skill folders contained no recognized code/config files. No skill folders were missing and no files were skipped.
+
+Two Python syntax defects were confirmed. Minimal patches are stored in patches/upstream/m2.2-syntax-fixes.patch and pass git apply --check. They are not applied to the third-party submodule, which remains pinned at 89322ddad41ddfe4ddcf2df9f62d092cd41b3fce.
+
+After contextual review, 18 indicators remain: two HIGH and sixteen MEDIUM; no CRITICAL findings remain. The HIGH findings concern dynamic execution of caller-supplied Python source and shell=True for CLI-supplied server commands. The MEDIUM set includes filesystem cleanup calls and a fixed-command diagnostic helper. Findings are not proof of exploitability.
+
+Six unit tests for the Atlas static analyzer pass. No imported code, installer, dependency, or skill was executed. Runtime behavior, integration correctness, license compatibility, and exploitability remain outside this static milestone. See Muse/catalog/classification/m2.2/ for reports and evidence.

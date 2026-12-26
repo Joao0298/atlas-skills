@@ -1,0 +1,25 @@
+{
+  "audit": "M2.2 full catalog static code audit",
+  "upstream_repository": "https://github.com/aicodedecode/awesome-muse-skills",
+  "upstream_commit": "89322ddad41ddfe4ddcf2df9f62d092cd41b3fce",
+  "catalog_skill_records": 3500,
+  "unique_code_files_scanned": 1019,
+  "skills_with_code": 272,
+  "skills_without_recognized_code": 3228,
+  "missing_skill_folders": 0,
+  "skills_with_syntax_errors": 2,
+  "syntax_error_count": 2,
+  "static_findings": 18,
+  "severity_counts": {
+    "MEDIUM": 16,
+    "HIGH": 2
+  },
+  "skipped_files": [],
+  "method": "Python AST + compile-only syntax validation; targeted text rules for other code/config; no execution.",
+  "limitations": [
+    "Static indicators are not confirmed vulnerabilities; human contextual review is required.",
+    "Regex rules can produce false positives and false negatives.",
+    "No skill, script, installer, dependency, build, or network workflow was executed.",
+    "The upstream submodule is preserved at its pinned commit; remediation patches are maintained in Atlas."
+  ]
+}

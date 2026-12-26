@@ -1,0 +1,3 @@
+﻿skill,skill_path,file,line,column,message
+brenda-database,skills-imported/brenda-database/SKILL.md,skills-imported/brenda-database/scripts/brenda_queries.py,559,101,invalid syntax
+ui-design-system,skills-imported/ui-design-system/SKILL.md,skills-imported/ui-design-system/scripts/design_token_generator.py,64,30,unterminated string literal (detected at line 64)

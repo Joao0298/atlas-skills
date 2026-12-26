@@ -116,3 +116,30 @@
 - Nenhum código foi executado, nenhuma dependência instalada e nenhuma skill ativada.
 - Relatórios detalhados: classificação/m2.1/m2.1-code-audit-report.md, m2.1-manual-review.md, code-findings.csv, code-findings.json, skills-code-inventory.csv e python-syntax-review.json.
 - A inspeção é estática e não constitui certificação de segurança.
+
+
+## M2.2 — full 3,500-skill code audit (2026-12-26)
+
+The complete catalog was statically inventoried against pinned upstream commit 89322ddad41ddfe4ddcf2df9f62d092cd41b3fce.
+
+- 3,500 skill records covered; zero missing skill folders.
+- 1,019 unique code/config files scanned across 272 skills.
+- 3,228 skill folders contained no recognized code/config files.
+- Two Python syntax defects confirmed and captured in patches/upstream/m2.2-syntax-fixes.patch.
+- 18 contextual static indicators remain: 2 HIGH and 16 MEDIUM; no CRITICAL findings remain after placeholder/test-fixture false positives were removed.
+- Six unit tests for the Atlas static-audit analyzer pass.
+- Patch applicability validated with git apply --check.
+- No third-party skill, script, installer, or dependency was executed or installed.
+
+See:
+- m2.2/m2.2-audit-report.md
+- m2.2/m2.2-manual-review.md
+- m2.2/m2.2-audit.json
+- m2.2/m2.2-findings.csv
+- m2.2/m2.2-syntax-errors.csv
+- m2.2/m2.2-skills-inventory.csv
+- scripts/m2_2_full_catalog_audit.py
+- scripts/m2_2_apply_contextual_review.py
+- tests/test_m2_2_static_audit.py
+
+**Disposition:** catalog coverage and static review are complete for this milestone. The two syntax patches are prepared but not applied to the third-party submodule. The two HIGH-risk findings require upstream remediation or isolation before those helpers are used with untrusted input. This is not a runtime security certification.
