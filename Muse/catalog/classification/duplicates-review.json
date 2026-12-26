@@ -1,0 +1,444 @@
+{
+  "academy-guide": [
+    "skills-imported/academy-guide/SKILL.md",
+    "skills/academy-guide/SKILL.md"
+  ],
+  "agent-evaluation": [
+    "skills-imported/agent-evaluation/SKILL.md",
+    "skills/agent-evaluation/SKILL.md"
+  ],
+  "agent-management": [
+    "skills-imported/agent-management/SKILL.md",
+    "skills/agent-management/SKILL.md"
+  ],
+  "agent-manager-skill": [
+    "skills-imported/agent-manager-skill/SKILL.md",
+    "skills/agent-manager-skill/SKILL.md"
+  ],
+  "agent-memory-systems": [
+    "skills-imported/agent-memory-systems/SKILL.md",
+    "skills/agent-memory-systems/SKILL.md"
+  ],
+  "agent-messaging": [
+    "skills-imported/agent-messaging/SKILL.md",
+    "skills/agent-messaging/SKILL.md"
+  ],
+  "agent-tool-builder": [
+    "skills-imported/agent-tool-builder/SKILL.md",
+    "skills/agent-tool-builder/SKILL.md"
+  ],
+  "agents-autogpt": [
+    "skills-imported/agents-autogpt/SKILL.md",
+    "skills/agents-autogpt/SKILL.md"
+  ],
+  "agents-crewai": [
+    "skills-imported/agents-crewai/SKILL.md",
+    "skills/agents-crewai/SKILL.md"
+  ],
+  "agents-langchain": [
+    "skills-imported/agents-langchain/SKILL.md",
+    "skills/agents-langchain/SKILL.md"
+  ],
+  "agents-llamaindex": [
+    "skills-imported/agents-llamaindex/SKILL.md",
+    "skills/agents-llamaindex/SKILL.md"
+  ],
+  "ai-agents-architect": [
+    "skills-imported/ai-agents-architect/SKILL.md",
+    "skills/ai-agents-architect/SKILL.md"
+  ],
+  "api-integration-specialist": [
+    "skills-imported/api-integration-specialist/SKILL.md",
+    "skills/api-integration-specialist/SKILL.md"
+  ],
+  "autonomous-agent-patterns": [
+    "skills-imported/autonomous-agent-patterns/SKILL.md",
+    "skills/autonomous-agent-patterns/SKILL.md"
+  ],
+  "autonomous-agents": [
+    "skills-imported/autonomous-agents/SKILL.md",
+    "skills/autonomous-agents/SKILL.md"
+  ],
+  "bash-pro": [
+    "skills-imported/bash-pro/SKILL.md",
+    "skills/bash-pro/SKILL.md"
+  ],
+  "brainstorming": [
+    "skills-imported/brainstorming/SKILL.md",
+    "skills/brainstorming/SKILL.md"
+  ],
+  "brand-guidelines": [
+    "skills-imported/brand-guidelines/SKILL.md",
+    "skills/brand-guidelines/SKILL.md"
+  ],
+  "c-pro": [
+    "skills-imported/c-pro/SKILL.md",
+    "skills/c-pro/SKILL.md"
+  ],
+  "claude-code-guide": [
+    "skills-imported/claude-code-guide/SKILL.md",
+    "skills/claude-code-guide/SKILL.md"
+  ],
+  "clean-architecture": [
+    "skills-imported/clean-architecture/SKILL.md",
+    "skills/clean-architecture/SKILL.md"
+  ],
+  "clean-code": [
+    "skills-imported/clean-code/SKILL.md",
+    "skills/clean-code/SKILL.md"
+  ],
+  "cloud-security": [
+    "skills-imported/cloud-security/SKILL.md",
+    "skills/cloud-security/SKILL.md"
+  ],
+  "code-reviewer": [
+    "skills-imported/code-reviewer/SKILL.md",
+    "skills/code-reviewer/SKILL.md"
+  ],
+  "android": [
+    "skills-imported/contact-center/android/SKILL.md",
+    "skills-imported/meeting-sdk/android/SKILL.md",
+    "skills-imported/video-sdk/android/SKILL.md",
+    "skills-imported/virtual-agent/android/SKILL.md"
+  ],
+  "ios": [
+    "skills-imported/contact-center/ios/SKILL.md",
+    "skills-imported/meeting-sdk/ios/SKILL.md",
+    "skills-imported/video-sdk/ios/SKILL.md",
+    "skills-imported/virtual-agent/ios/SKILL.md"
+  ],
+  "web": [
+    "skills-imported/contact-center/web/SKILL.md",
+    "skills-imported/meeting-sdk/web/SKILL.md",
+    "skills-imported/video-sdk/web/SKILL.md",
+    "skills-imported/virtual-agent/web/SKILL.md"
+  ],
+  "content-strategist": [
+    "skills-imported/content-strategist/SKILL.md",
+    "skills/content-strategist/SKILL.md"
+  ],
+  "context-engineering": [
+    "skills-imported/context-engineering/SKILL.md",
+    "skills/context-engineering/SKILL.md"
+  ],
+  "context-window-management": [
+    "skills-imported/context-window-management/SKILL.md",
+    "skills/context-window-management/SKILL.md"
+  ],
+  "context7-auto-research": [
+    "skills-imported/context7-auto-research/SKILL.md",
+    "skills/context7-auto-research/SKILL.md"
+  ],
+  "conversation-memory": [
+    "skills-imported/conversation-memory/SKILL.md",
+    "skills/conversation-memory/SKILL.md"
+  ],
+  "cpp-pro": [
+    "skills-imported/cpp-pro/SKILL.md",
+    "skills/cpp-pro/SKILL.md"
+  ],
+  "cra-vulnerability-obligations": [
+    "skills-imported/cra-vulnerability-obligations/SKILL.md",
+    "skills/cra-vulnerability-obligations/SKILL.md"
+  ],
+  "csharp-pro": [
+    "skills-imported/csharp-pro/SKILL.md",
+    "skills/csharp-pro/SKILL.md"
+  ],
+  "data-scientist": [
+    "skills-imported/data-scientist/SKILL.md",
+    "skills/data-scientist/SKILL.md"
+  ],
+  "deep-research": [
+    "skills-imported/deep-research/SKILL.md",
+    "skills-imported/deep-research/deep-research/SKILL.md"
+  ],
+  "dependabot-review": [
+    "skills-imported/dependabot-review/SKILL.md",
+    "skills/dependabot-review/SKILL.md"
+  ],
+  "discernment-nudge": [
+    "skills-imported/discernment-nudge/SKILL.md",
+    "skills/discernment-nudge/SKILL.md"
+  ],
+  "django-pro": [
+    "skills-imported/django-pro/SKILL.md",
+    "skills/django-pro/SKILL.md"
+  ],
+  "docs-search": [
+    "skills-imported/docs-search/SKILL.md",
+    "skills/docs-search/SKILL.md"
+  ],
+  "elixir-pro": [
+    "skills-imported/elixir-pro/SKILL.md",
+    "skills/elixir-pro/SKILL.md"
+  ],
+  "exa-search": [
+    "skills-imported/exa-search/SKILL.md",
+    "skills-imported/exa-search/exa-search/SKILL.md"
+  ],
+  "fastapi-pro": [
+    "skills-imported/fastapi-pro/SKILL.md",
+    "skills/fastapi-pro/SKILL.md"
+  ],
+  "file-organizer": [
+    "skills-imported/file-organizer/SKILL.md",
+    "skills/file-organizer/SKILL.md"
+  ],
+  "git-commit-helper": [
+    "skills-imported/git-commit-helper/SKILL.md",
+    "skills/git-commit-helper/SKILL.md"
+  ],
+  "github-actions-templates": [
+    "skills-imported/github-actions-templates/SKILL.md",
+    "skills/github-actions-templates/SKILL.md"
+  ],
+  "github-workflow-automation": [
+    "skills-imported/github-workflow-automation/SKILL.md",
+    "skills/github-workflow-automation/SKILL.md"
+  ],
+  "gitops-workflow": [
+    "skills-imported/gitops-workflow/SKILL.md",
+    "skills/gitops-workflow/SKILL.md"
+  ],
+  "google-analytics": [
+    "skills-imported/google-analytics/SKILL.md",
+    "skills/google-analytics/SKILL.md"
+  ],
+  "graph-query": [
+    "skills-imported/graph-query/SKILL.md",
+    "skills/graph-query/SKILL.md"
+  ],
+  "haskell-pro": [
+    "skills-imported/haskell-pro/SKILL.md",
+    "skills/haskell-pro/SKILL.md"
+  ],
+  "humanizer": [
+    "skills-imported/humanizer/SKILL.md",
+    "skills/humanizer/SKILL.md"
+  ],
+  "incident-commander": [
+    "skills-imported/incident-commander/SKILL.md",
+    "skills/incident-commander/SKILL.md"
+  ],
+  "incident-reporting-navigator": [
+    "skills-imported/incident-reporting-navigator/SKILL.md",
+    "skills/incident-reporting-navigator/SKILL.md"
+  ],
+  "incident-responder": [
+    "skills-imported/incident-responder/SKILL.md",
+    "skills/incident-responder/SKILL.md"
+  ],
+  "inngest": [
+    "skills-imported/inngest/SKILL.md",
+    "skills/inngest/SKILL.md"
+  ],
+  "java-pro": [
+    "skills-imported/java-pro/SKILL.md",
+    "skills/java-pro/SKILL.md"
+  ],
+  "javascript-pro": [
+    "skills-imported/javascript-pro/SKILL.md",
+    "skills/javascript-pro/SKILL.md"
+  ],
+  "langgraph": [
+    "skills-imported/langgraph/SKILL.md",
+    "skills/langgraph/SKILL.md"
+  ],
+  "literature-review": [
+    "skills-imported/literature-review/SKILL.md",
+    "skills/literature-review/SKILL.md"
+  ],
+  "mac-storage-cleaner": [
+    "skills-imported/mac-storage-cleaner/SKILL.md",
+    "skills/mac-storage-cleaner/SKILL.md"
+  ],
+  "mcp-builder": [
+    "skills-imported/mcp-builder/SKILL.md",
+    "skills/mcp-builder/SKILL.md"
+  ],
+  "client-view": [
+    "skills-imported/meeting-sdk-web/client-view/SKILL.md",
+    "skills-imported/meeting-sdk/web/client-view/SKILL.md"
+  ],
+  "component-view": [
+    "skills-imported/meeting-sdk-web/component-view/SKILL.md",
+    "skills-imported/meeting-sdk/web/component-view/SKILL.md"
+  ],
+  "linux": [
+    "skills-imported/meeting-sdk/linux/SKILL.md",
+    "skills-imported/video-sdk/linux/SKILL.md"
+  ],
+  "macos": [
+    "skills-imported/meeting-sdk/macos/SKILL.md",
+    "skills-imported/video-sdk/macos/SKILL.md"
+  ],
+  "react-native": [
+    "skills-imported/meeting-sdk/react-native/SKILL.md",
+    "skills-imported/video-sdk/react-native/SKILL.md"
+  ],
+  "windows": [
+    "skills-imported/meeting-sdk/windows/SKILL.md",
+    "skills-imported/video-sdk/windows/SKILL.md"
+  ],
+  "memory-search": [
+    "skills-imported/memory-search/SKILL.md",
+    "skills/memory-search/SKILL.md"
+  ],
+  "n8n-workflow-patterns": [
+    "skills-imported/n8n-workflow-patterns/SKILL.md",
+    "skills/n8n-workflow-patterns/SKILL.md"
+  ],
+  "php-pro": [
+    "skills-imported/php-pro/SKILL.md",
+    "skills/php-pro/SKILL.md"
+  ],
+  "planning-with-files": [
+    "skills-imported/planning-with-files/SKILL.md",
+    "skills/planning-with-files/SKILL.md"
+  ],
+  "planning": [
+    "skills-imported/planning/SKILL.md",
+    "skills/planning/SKILL.md"
+  ],
+  "prompt-engineer": [
+    "skills-imported/prompt-engineer/SKILL.md",
+    "skills/prompt-engineer/SKILL.md"
+  ],
+  "prompt-engineering-guidance": [
+    "skills-imported/prompt-engineering-guidance/SKILL.md",
+    "skills/prompt-engineering-guidance/SKILL.md"
+  ],
+  "prompt-engineering": [
+    "skills-imported/prompt-engineering/SKILL.md",
+    "skills/prompt-engineering/SKILL.md"
+  ],
+  "pydantic-ai": [
+    "skills-imported/pydantic-ai/SKILL.md",
+    "skills/pydantic-ai/SKILL.md"
+  ],
+  "python-pro": [
+    "skills-imported/python-pro/SKILL.md",
+    "skills/python-pro/SKILL.md"
+  ],
+  "qa-test-planner": [
+    "skills-imported/qa-test-planner/SKILL.md",
+    "skills/qa-test-planner/SKILL.md"
+  ],
+  "rag-engineer": [
+    "skills-imported/rag-engineer/SKILL.md",
+    "skills/rag-engineer/SKILL.md"
+  ],
+  "react-best-practices": [
+    "skills-imported/react-best-practices/SKILL.md",
+    "skills/react-best-practices/SKILL.md"
+  ],
+  "regulatory-threat-model": [
+    "skills-imported/regulatory-threat-model/SKILL.md",
+    "skills/regulatory-threat-model/SKILL.md"
+  ],
+  "research-engineer": [
+    "skills-imported/research-engineer/SKILL.md",
+    "skills/research-engineer/SKILL.md"
+  ],
+  "rote": [
+    "skills-imported/rote/SKILL.md",
+    "skills/rote/SKILL.md"
+  ],
+  "ruby-pro": [
+    "skills-imported/ruby-pro/SKILL.md",
+    "skills/ruby-pro/SKILL.md"
+  ],
+  "rust-pro": [
+    "skills-imported/rust-pro/SKILL.md",
+    "skills/rust-pro/SKILL.md"
+  ],
+  "scala-pro": [
+    "skills-imported/scala-pro/SKILL.md",
+    "skills/scala-pro/SKILL.md"
+  ],
+  "senior-architect": [
+    "skills-imported/senior-architect/SKILL.md",
+    "skills/senior-architect/SKILL.md"
+  ],
+  "senior-backend": [
+    "skills-imported/senior-backend/SKILL.md",
+    "skills/senior-backend/SKILL.md"
+  ],
+  "senior-devops": [
+    "skills-imported/senior-devops/SKILL.md",
+    "skills/senior-devops/SKILL.md"
+  ],
+  "senior-frontend": [
+    "skills-imported/senior-frontend/SKILL.md",
+    "skills/senior-frontend/SKILL.md"
+  ],
+  "senior-fullstack": [
+    "skills-imported/senior-fullstack/SKILL.md",
+    "skills/senior-fullstack/SKILL.md"
+  ],
+  "senior-prompt-engineer": [
+    "skills-imported/senior-prompt-engineer/SKILL.md",
+    "skills/senior-prompt-engineer/SKILL.md"
+  ],
+  "senior-qa": [
+    "skills-imported/senior-qa/SKILL.md",
+    "skills/senior-qa/SKILL.md"
+  ],
+  "senior-security": [
+    "skills-imported/senior-security/SKILL.md",
+    "skills/senior-security/SKILL.md"
+  ],
+  "seo": [
+    "skills-imported/seo/SKILL.md",
+    "skills-imported/seo/seo/SKILL.md"
+  ],
+  "skill-creator": [
+    "skills-imported/skill-creator/SKILL.md",
+    "skills/skill-creator/SKILL.md"
+  ],
+  "sql-pro": [
+    "skills-imported/sql-pro/SKILL.md",
+    "skills/sql-pro/SKILL.md"
+  ],
+  "swiftui-pro": [
+    "skills-imported/swiftui-pro/SKILL.md",
+    "skills/swiftui-pro/SKILL.md"
+  ],
+  "tailwind-patterns": [
+    "skills-imported/tailwind-patterns/SKILL.md",
+    "skills/tailwind-patterns/SKILL.md"
+  ],
+  "trigger-dev": [
+    "skills-imported/trigger-dev/SKILL.md",
+    "skills/trigger-dev/SKILL.md"
+  ],
+  "typescript-pro": [
+    "skills-imported/typescript-pro/SKILL.md",
+    "skills/typescript-pro/SKILL.md"
+  ],
+  "video-editing": [
+    "skills-imported/video-editing/SKILL.md",
+    "skills-imported/video-editing/video-editing/SKILL.md"
+  ],
+  "webapp-testing": [
+    "skills-imported/webapp-testing/SKILL.md",
+    "skills/webapp-testing/SKILL.md"
+  ],
+  "weekly-review": [
+    "skills-imported/weekly-review/SKILL.md",
+    "skills/weekly-review/SKILL.md"
+  ],
+  "workflow-automation": [
+    "skills-imported/workflow-automation/SKILL.md",
+    "skills/workflow-automation/SKILL.md"
+  ],
+  "yeet": [
+    "skills-imported/yeet/SKILL.md",
+    "skills/yeet/SKILL.md"
+  ],
+  "zapier-make-patterns": [
+    "skills-imported/zapier-make-patterns/SKILL.md",
+    "skills/zapier-make-patterns/SKILL.md"
+  ]
+}
