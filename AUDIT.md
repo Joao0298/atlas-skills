@@ -100,8 +100,8 @@ The earlier M2.1 review also retains two additional HIGH operational concerns in
 - The typescript-expert diagnostic script was also rewritten to use shell=False and no package auto-install.
 - 727 Python files compile-checked with zero syntax errors; catalog-wide AST checks for exec/eval, os.system/os.popen, and subprocess shell=True returned zero.
 - Atlas tests: 13 passed; skill-comply tests: 21 passed.
-- No skill workload was run; no dependencies were installed; no Docker image was built or launched. skill-comply remains fail-closed until a reviewed digest-pinned image is configured and tested.
-- Residual: Docker bridge network egress, host Docker daemon/runtime trust, full license review, and non-Python/runtime validation remain open.
+- No skill workload was run and no API key was used. A reviewed local image was built and offline-verified in M2.3.1; live model-backed scenarios remain gated on external egress controls and explicit approval.
+- Residual: Docker bridge network egress, host Docker daemon/runtime trust, full license review, and non-Python/runtime validation remain open. The local image passed offline fixture checks; no live model call was made.
 
-See docs/m2.3-remediation.md and Muse/catalog/classification/m2.3/.
+See docs/m2.3-remediation.md, docs/m2.3.1-docker-sandbox.md, and Muse/catalog/classification/m2.3/.
 - A high-confidence secret/artifact screen inspected 9,265 text files in the controlled copy and found zero sensitive-filename, private-key, or common-token indicators. This check is not exhaustive.

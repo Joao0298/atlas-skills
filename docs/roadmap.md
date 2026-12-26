@@ -43,21 +43,25 @@ Kill or archive a workflow when it produces no qualified conversation, sale, tim
 - [x] Add a reproducible static-audit script and unit tests.
 - [x] Prepare and validate non-invasive patches for two upstream Python syntax defects.
 - [ ] Apply upstream fixes through an authorized fork or upstream contribution.
-- [ ] Remediate the two HIGH-risk execution patterns before using those helpers with untrusted input.
-- [ ] Perform runtime and integration validation only for individually selected skills in disposable isolation.
+- [x] Remediate the two HIGH-risk execution patterns in a separate controlled copy (M2.3).
+- [x] Build and verify a digest-pinned Docker image using an offline fixture (M2.3.1).
+- [ ] Configure and validate external network egress controls before a live model-backed scenario.
+- [ ] Complete per-skill license compatibility and non-Python/runtime review before enabling or redistributing individual skills.
 
-The static catalog-audit milestone is complete. The broader Atlas product roadmap remains open; the imported catalog is not a tested or production-approved runtime.
+The static catalog-audit milestone is complete. M2.3 remediation and the M2.3.1 offline Docker image milestone are complete in the controlled copy. The original upstream submodule remains unchanged. Live model-backed runtime validation remains gated on external egress controls and explicit approval.
 
 
 ## M2.3 — Controlled catalog remediation (2026-12-26)
+
 - [x] Preserve upstream submodule and create a separate 3,500-skill controlled copy.
 - [x] Remove in-process execution of model-generated Python; default code reward fails closed.
 - [x] Replace shell=True server launcher with JSON argv and shell=False.
 - [x] Remove Bash and package-manager setup from skill-comply; require digest-pinned Docker runner.
 - [x] Fix two Python syntax defects and one reward preset initialization defect in the controlled copy.
 - [x] Remove shell=True and npx auto-install behavior from typescript-expert diagnostics.
-- [x] Verify 727 Python files, 13 Atlas unit tests, and 21 skill-comply tests.
-- [ ] Build/review a digest-pinned skill-comply image and perform an isolated end-to-end run with network egress controls.
-- [ ] Complete per-skill license compatibility and non-Python/runtime review before enabling or redistributing individual skills.
+- [x] Verify 727 Python files, 13 Atlas unit tests, and 21 skill-comply tests during M2.3.
+- [x] Build/review digest-pinned skill-comply image and pass offline fixture checks in M2.3.1.
+- [ ] Perform a single benign live model fixture run after external egress controls are enforced.
+- [ ] Complete per-skill license compatibility and non-Python/runtime review before enabling individual skills.
 
-M2.3 code remediation is complete in the controlled copy. The sandbox image and runtime certification remain intentionally pending; the original upstream remains unchanged.
+M2.3 code remediation and M2.3.1 image construction/offline validation are complete. No skill workloads have been activated.

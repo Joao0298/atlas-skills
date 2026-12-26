@@ -1,0 +1,40 @@
+{
+  "image": {
+    "tag": "atlas/skill-comply:2.1.358",
+    "localImageId": "sha256:6dc1caa6092fc750841f79bd2d7695221084557e912eac15b3bca2334be64d23",
+    "dockerfileFrontend": "docker/dockerfile:1@sha256:572cebbc2b15e6f84c077742952674889cb63cd5e9b80abdffcbe587b6f19183",
+    "pythonBase": "python:3.12-slim-bookworm@sha256:632b142d1919e68b62ff253ce73cec78dc0ea7ae7809f096f50e36311ac3d0b2",
+    "targetPlatform": "linux/amd64",
+    "runtimeUser": "10001:10001",
+    "runtimeRootFilesystem": "read-only by docker run policy"
+  },
+  "claudeCode": {
+    "version": "2.1.358",
+    "binarySha256": "b4867406bbf4053e627d466a46dde08b509962e4f0cd240deefc08ed440617d5",
+    "manifestSignature": "verified during Docker build",
+    "signingKeyFingerprint": "31DDDE24DDFAB679F42D7BD2BAA929FF1A7ECACE",
+    "manifestSource": "https://downloads.claude.ai/claude-code-releases/2.1.358/manifest.json"
+  },
+  "python": {
+    "PyYAML": "6.0.3",
+    "wheelSha256": "ba1cc08a7ccde2d2ec775841541641e4548226580ab850948cbfda66a1befcdc"
+  },
+  "aptPackagePins": {
+    "bash": "5.2.15-2+b13",
+    "ca-certificates": "20250419~deb12u2",
+    "curl": "7.88.1-10+deb12u15",
+    "gnupg": "2.2.40-1.1+deb12u2"
+  },
+  "verification": {
+    "imageBuild": "passed",
+    "offlineFixture": "passed",
+    "containerUser": "10001",
+    "network": "none during fixture",
+    "rootFilesystem": "read-only during fixture",
+    "writableWorkspaceMount": "passed",
+    "writableTmpfs": "passed",
+    "realApiKeyUsed": false,
+    "skillWorkloadsExecuted": false
+  },
+  "status": "built-and-offline-fixture-verified; external egress policy and live model scenario remain pending"
+}

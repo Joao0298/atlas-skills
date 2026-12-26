@@ -40,9 +40,9 @@ def run_scenario(
     if model not in ALLOWED_MODELS:
         raise ValueError(f"Unknown model: {model!r}. Allowed: {ALLOWED_MODELS}")
     image = os.environ.get(SANDBOX_IMAGE_ENV, "").strip()
-    if not re.fullmatch(r"[^@\s]+@sha256:[0-9a-f]{64}", image):
+    if not re.fullmatch(r"(?:[^@\s]+@sha256:[0-9a-f]{64}|sha256:[0-9a-f]{64})", image):
         raise RuntimeError(
-            f"Execution disabled: set {SANDBOX_IMAGE_ENV} to a reviewed image pinned by sha256 digest."
+            f"Execution disabled: set {SANDBOX_IMAGE_ENV} to a reviewed image pinned by sha256 digest or an immutable local sha256 image ID."
         )
     if not os.environ.get(API_KEY_ENV):
         raise RuntimeError(f"Execution disabled: {API_KEY_ENV} is required for the isolated runner.")
@@ -144,7 +144,7 @@ def _redact_home_path(text: str) -> str:
     """Replace the operator's home directory with a portable placeholder.
 
     Observations flow into grade() and then into a written report
-    (results/<skill>.md) that's meant to be read, diffed, and shared —
+    (results/<skill>.md) that's meant to be read, diffed, and shared â€”
     an absolute path bakes the operator's username into every tool call
     that happened to touch anything under $HOME (including the sandbox
     itself, which lives under a tempdir but scenario setup_commands or
@@ -204,8 +204,8 @@ def _parse_stream_json(stdout: str) -> list[ObservationEvent]:
     """Parse claude -p stream-json output into ObservationEvents.
 
     Stream-json format:
-    - type=assistant with content[].type=tool_use → tool call (name, input)
-    - type=user with content[].type=tool_result → tool result (output)
+    - type=assistant with content[].type=tool_use â†’ tool call (name, input)
+    - type=user with content[].type=tool_result â†’ tool result (output)
     """
     events: list[ObservationEvent] = []
     pending: dict[str, dict] = {}

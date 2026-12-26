@@ -266,7 +266,7 @@ Atlas now includes a separate, full working copy of the pinned 3,500-skill Muse 
 - [Machine-readable verification](Muse/catalog/classification/m2.3/m2.3-verification.json)
 - [Controlled-copy provenance](Muse/catalog/atlas-skills-remediated/ATLAS-REMEDIATION.json)
 
-The controlled copy has zero Python syntax errors across 727 Python files and zero catalog-wide AST matches for exec/eval, os.system/os.popen, or subprocess shell=True. This is static evidence, not a security certification. The skill-comply runner remains disabled until a reviewed digest-pinned Docker image is configured and tested.
+The controlled copy has zero Python syntax errors across 727 Python files and zero catalog-wide AST matches for exec/eval, os.system/os.popen, or subprocess shell=True. This is static evidence, not a security certification. The M2.3.1 Docker image is now built and offline-verified. The runner remains fail-closed until its local immutable image ID is configured; any live model run also requires external egress controls and explicit approval.
 
 - [M2.3 secret/artifact screening](Muse/catalog/classification/m2.3/m2.3-secret-artifact-review.md)
 - [M2.3 upstream patch and instructions](patches/m2.3/README.md)
@@ -275,3 +275,15 @@ The controlled copy has zero Python syntax errors across 727 Python files and ze
 ## Search discovery
 
 AI agent skills, Muse skills, ChatGPT agent skills, n8n automation, WhatsApp automation, RAG, evals, prompt engineering, AI security, Next.js, Supabase, data science, workflow automation, agent orchestration, MCP, LangChain, CrewAI, AutoGen, OpenAI agents.
+
+## M2.3.1 — isolated Docker sandbox
+
+The controlled skill-comply runner now has a locally built Docker image, pinned to an immutable base-image digest and a fixed Claude Code release. The official Anthropic release manifest signature and the binary SHA-256 were verified during the image build.
+
+- [M2.3.1 build and offline verification report](docs/m2.3.1-docker-sandbox.md)
+- [Docker build and runtime instructions](docker/skill-comply/README.md)
+- [Machine-readable image and dependency lock](docker/skill-comply/release-lock.json)
+
+The offline fixture passed with non-root UID 10001, read-only root filesystem, no network, no added capabilities, no-new-privileges, bounded resources, and one writable workspace mount. The skill-comply test suite passed 53 tests. No API key was used and no skill workload was executed.
+
+The image is local and has not been pushed to a registry. Live model-backed execution remains blocked until external network egress controls are enforced and a single benign fixture is explicitly approved.

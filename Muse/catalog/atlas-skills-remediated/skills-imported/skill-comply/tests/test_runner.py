@@ -307,3 +307,24 @@ class TestDockerSandboxPolicy:
         allowed = argv[argv.index("--allowedTools") + 1]
         assert "Bash" not in allowed
         assert allowed == "Read,Write,Edit,Glob,Grep"
+
+    def test_accepts_immutable_local_image_id(self, monkeypatch):
+        scenario = _FakeScenario(id="local-image-id", prompt="safe fixture", setup_commands=())
+        image_id = "sha256:" + "c" * 64
+        monkeypatch.setenv("SKILL_COMPLY_SANDBOX_IMAGE", image_id)
+        monkeypatch.setenv("ANTHROPIC_API_KEY", "unit-test-only")
+        monkeypatch.setattr("scripts.runner.shutil.which", lambda _: "docker")
+        monkeypatch.setattr("scripts.runner._setup_sandbox", lambda *a, **kw: None)
+        fake_result = subprocess.CompletedProcess(args=["docker"], returncode=0, stdout="", stderr="")
+        with patch("scripts.runner.subprocess.run", return_value=fake_result) as run:
+            run_scenario(scenario, model="haiku")
+        argv = run.call_args.args[0]
+        assert image_id in argv
+        assert "--pull=never" in argv
+
+    def test_rejects_mutable_local_tag(self, monkeypatch):
+        scenario = _FakeScenario(id="mutable-tag", prompt="safe fixture", setup_commands=())
+        monkeypatch.setenv("SKILL_COMPLY_SANDBOX_IMAGE", "atlas/skill-comply:2.1.358")
+        monkeypatch.setenv("ANTHROPIC_API_KEY", "unit-test-only")
+        with pytest.raises(RuntimeError, match="digest"):
+            run_scenario(scenario, model="haiku")

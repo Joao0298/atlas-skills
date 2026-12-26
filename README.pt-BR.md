@@ -209,7 +209,18 @@ O Atlas agora inclui uma cópia completa e separada do catálogo Muse fixado em 
 - [Verificação em JSON](Muse/catalog/classification/m2.3/m2.3-verification.json)
 - [Proveniência da cópia controlada](Muse/catalog/atlas-skills-remediated/ATLAS-REMEDIATION.json)
 
-A cópia controlada não apresenta erros de sintaxe Python nos 727 arquivos analisados e não contém correspondências AST para exec/eval, os.system/os.popen ou subprocess shell=True em Python. Isso é evidência estática, não certificação de segurança. O executor skill-comply permanece bloqueado até que uma imagem Docker revisada e fixada por digest seja configurada e testada.
+A cópia controlada não apresenta erros de sintaxe Python nos 727 arquivos analisados e não contém correspondências AST para exec/eval, os.system/os.popen ou subprocess shell=True em Python. Isso é evidência estática, não certificação de segurança. A imagem Docker foi construída e verificada em fixture offline no M2.3.1. O executor continua fail-closed até a configuração do ID imutável local; qualquer execução de modelo também exige controles externos de saída de rede e aprovação explícita.
 
 - [Verificação de segredos e artefatos M2.3](Muse/catalog/classification/m2.3/m2.3-secret-artifact-review.md)
 - [Patch M2.3 para a origem e instruções](patches/m2.3/README.md)
+
+
+## M2.3.1 — imagem Docker isolada
+
+A imagem local do executor skill-comply foi construída com bases fixadas por digest, Claude Code 2.1.358 validado por assinatura GPG e SHA-256 do manifesto oficial, e PyYAML 6.0.3 com hash fixado. O teste offline passou com usuário não-root, filesystem raiz somente leitura, sem rede, sem capabilities adicionais e com limites de recursos. A suíte skill-comply passou com 53 testes.
+
+- [Relatório técnico M2.3.1](docs/m2.3.1-docker-sandbox.md)
+- [Instruções de build e teste](docker/skill-comply/README.md)
+- [Lock da imagem e dependências](docker/skill-comply/release-lock.json)
+
+Nenhuma chave API foi usada, nenhum cenário de agente foi executado e nenhuma skill foi ativada. A imagem não foi enviada a um registry. A próxima etapa depende de controles externos de egress e aprovação explícita de um fixture benigno.
