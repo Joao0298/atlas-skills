@@ -1,0 +1,140 @@
+# Muse — Atlas Skills | Guia em português
+
+O repositório principal é mantido em **inglês** para alcance internacional. Esta página traduz e organiza todas as skills para leitura rápida em português.
+
+**Regra de uso:** abra o `SKILL.md`, leia inteiro, adapte os gates humanos ao seu contexto e teste em tarefa pequena antes de automatizar.
+
+## Pacote de especialização — 12 primeiras
+
+| # | Skill | Tradução prática | Área |
+|---:|---|---|---|
+| 1 | `n8n-workflow-patterns` | Padrões profissionais de workflows n8n | Automação |
+| 2 | `ai-agents-architect` | Arquitetura de agentes autônomos | Agentes |
+| 3 | `agents-pro` | Engenharia profissional de agentes | Desenvolvimento |
+| 4 | `ai-engineer` | IA em produção | Engenharia de IA |
+| 5 | `agent-evaluation` | Testes e avaliação de agentes | Qualidade |
+| 6 | `whatsapp-pro` | WhatsApp empresarial | Atendimento |
+| 7 | `workflow-automation` | Automação empresarial confiável | Automação |
+| 8 | `nextjs-pro` | Desenvolvimento web com Next.js | Desenvolvimento |
+| 9 | `webapp-testing` | Testes de aplicações web | Qualidade |
+| 10 | `security-review` | Auditoria de segurança | Segurança |
+| 11 | `supabase-postgres-best-practices` | PostgreSQL e Supabase | Banco de dados |
+| 12 | `writing-assistant` | Documentação técnica e profissional | Escrita |
+
+## Catálogo completo traduzido
+
+### Segurança e curadoria
+
+| Skill | Tradução | Prioridade | Abrir |
+|---|---|---|---|
+| `safe-skill-curation` | Curadoria segura de skills | Core | [SKILL.md](Muse/skills/safe-skill-curation/SKILL.md) |
+
+### Engenharia de IA
+
+| Skill | Tradução | Prioridade | Abrir |
+|---|---|---|---|
+| `agent-evaluation-and-verification` | Avaliação e verificação de agentes | Core | [SKILL.md](Muse/skills/agent-evaluation-and-verification/SKILL.md) |
+| `context-and-rag-knowledge-base` | Contexto e base de conhecimento RAG | Core | [SKILL.md](Muse/skills/context-and-rag-knowledge-base/SKILL.md) |
+
+### Operação
+
+| Skill | Tradução | Prioridade | Abrir |
+|---|---|---|---|
+| `scheduled-publishing-with-approval-gates` | Publicação agendada com aprovação | Core | [SKILL.md](Muse/skills/scheduled-publishing-with-approval-gates/SKILL.md) |
+
+### Pesquisa
+
+| Skill | Tradução | Prioridade | Abrir |
+|---|---|---|---|
+| `ethical-trend-radar` | Radar ético de tendências | Core | [SKILL.md](Muse/skills/ethical-trend-radar/SKILL.md) |
+
+### Automação
+
+| Skill | Tradução | Prioridade | Abrir |
+|---|---|---|---|
+| `safe-n8n-whatsapp-automation` | Automação segura com n8n e WhatsApp | Core | [SKILL.md](Muse/skills/safe-n8n-whatsapp-automation/SKILL.md) |
+
+### Negócios e conteúdo
+
+| Skill | Tradução | Prioridade | Abrir |
+|---|---|---|---|
+| `authority-content-and-conversion` | Conteúdo de autoridade e conversão | Core | [SKILL.md](Muse/skills/authority-content-and-conversion/SKILL.md) |
+
+### Desenvolvimento e programação
+
+| Skill | Tradução | Prioridade | Abrir |
+|---|---|---|---|
+| `agents-pro` | Engenharia profissional de agentes | High | [SKILL.md](Muse/skills/agents-pro/SKILL.md) |
+| `ai-engineer` | Engenharia de IA em produção | High | [SKILL.md](Muse/skills/ai-engineer/SKILL.md) |
+| `agent-evaluation` | Testes e avaliação de agentes | High | [SKILL.md](Muse/skills/agent-evaluation/SKILL.md) |
+| `nextjs-pro` | Desenvolvimento profissional com Next.js | High | [SKILL.md](Muse/skills/nextjs-pro/SKILL.md) |
+| `zod-pro` | Validação de dados com Zod | Medium | [SKILL.md](Muse/skills/zod-pro/SKILL.md) |
+| `webapp-testing` | Testes de aplicações web | High | [SKILL.md](Muse/skills/webapp-testing/SKILL.md) |
+| `agent-memory-systems` | Sistemas de memória para agentes | High | [SKILL.md](Muse/skills/agent-memory-systems/SKILL.md) |
+
+### Automação e WhatsApp
+
+| Skill | Tradução | Prioridade | Abrir |
+|---|---|---|---|
+| `n8n-workflow-patterns` | Padrões profissionais de workflows n8n | Top 12 | [SKILL.md](Muse/skills/n8n-workflow-patterns/SKILL.md) |
+| `workflow-automation` | Arquitetura de automação confiável | Top 12 | [SKILL.md](Muse/skills/workflow-automation/SKILL.md) |
+| `whatsapp-pro` | WhatsApp empresarial profissional | Top 12 | [SKILL.md](Muse/skills/whatsapp-pro/SKILL.md) |
+| `ai-agents-architect` | Arquitetura de agentes autônomos | Top 12 | [SKILL.md](Muse/skills/ai-agents-architect/SKILL.md) |
+| `n8n-code-javascript` | JavaScript em nós Code do n8n | High | [SKILL.md](Muse/skills/n8n-code-javascript/SKILL.md) |
+| `n8n-validation-expert` | Diagnóstico e validação de workflows n8n | High | [SKILL.md](Muse/skills/n8n-validation-expert/SKILL.md) |
+
+### Segurança, auditoria e Red Team defensivo
+
+| Skill | Tradução | Prioridade | Abrir |
+|---|---|---|---|
+| `ai-safety` | Segurança e governança de IA | High | [SKILL.md](Muse/skills/ai-safety/SKILL.md) |
+| `security-review` | Revisão de segurança de código e sistemas | Top 12 | [SKILL.md](Muse/skills/security-review/SKILL.md) |
+| `zero-trust-architect` | Arquitetura Zero Trust | Medium | [SKILL.md](Muse/skills/zero-trust-architect/SKILL.md) |
+| `xdr-pro` | Detecção e resposta estendida XDR | Medium | [SKILL.md](Muse/skills/xdr-pro/SKILL.md) |
+| `ai-security` | Segurança de sistemas de IA | High | [SKILL.md](Muse/skills/ai-security/SKILL.md) |
+
+### Banco de dados e infraestrutura
+
+| Skill | Tradução | Prioridade | Abrir |
+|---|---|---|---|
+| `supabase-postgres-best-practices` | Boas práticas PostgreSQL e Supabase | Top 12 | [SKILL.md](Muse/skills/supabase-postgres-best-practices/SKILL.md) |
+| `nextjs-supabase-auth` | Autenticação Next.js com Supabase | High | [SKILL.md](Muse/skills/nextjs-supabase-auth/SKILL.md) |
+| `ansible-pro` | Automação de infraestrutura com Ansible | Medium | [SKILL.md](Muse/skills/ansible-pro/SKILL.md) |
+| `agent-orchestration` | Orquestração de múltiplos agentes | High | [SKILL.md](Muse/skills/agent-orchestration/SKILL.md) |
+
+### Negócios, produtividade e documentação
+
+| Skill | Tradução | Prioridade | Abrir |
+|---|---|---|---|
+| `writing-assistant` | Escrita e documentação profissional | Top 12 | [SKILL.md](Muse/skills/writing-assistant/SKILL.md) |
+| `academy-guide` | Formação e aprendizagem estruturada | Medium | [SKILL.md](Muse/skills/academy-guide/SKILL.md) |
+| `weekly-review` | Revisão semanal de projetos | Medium | [SKILL.md](Muse/skills/weekly-review/SKILL.md) |
+| `business-marketing-strategy` | Estratégia de negócios e marketing | Medium | [SKILL.md](Muse/skills/business-marketing-strategy/SKILL.md) |
+| `web-scraper` | Extração responsável de dados web | High | [SKILL.md](Muse/skills/web-scraper/SKILL.md) |
+
+## Glossário rápido
+
+| Inglês | Português prático |
+|---|---|
+| skill | habilidade procedural reutilizável do agente |
+| workflow | fluxo de trabalho |
+| gate | ponto de aprovação humana |
+| eval | avaliação mensurável do agente |
+| golden case | caso de teste de referência |
+| handoff | transferência para humano ou outro agente |
+| idempotency | repetir sem duplicar efeito |
+| RAG | busca em acervo para responder com fonte |
+| provenance | origem, data e rastreabilidade da informação |
+| guardrails | limites e proteções de comportamento |
+| observability | logs, métricas e rastreamento da execução |
+| rollback | retorno seguro ao estado anterior |
+
+## Segurança
+
+- Não execute instalador ou script de skill externa durante a curadoria.
+- Não coloque senha, token ou dado pessoal no chat ou no Git.
+- Publicar, gastar, mudar preço, enviar mensagem e conectar conta/payout exigem aprovação humana.
+- Sinal de demanda não é prova de lucro.
+- Conteúdo sempre original, sem prova falsa ou promessa de renda.
+
+[Voltar ao README principal em inglês](README.md)
