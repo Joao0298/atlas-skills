@@ -1,7 +1,7 @@
 ---
 name: ai-agents-architect
 description: Architect autonomous and multi-agent systems with perception/action loops, tool design, memory, planning, supervision, and evaluation. Use for agent platform design.
-category: Automation & WhatsApp
+category: Development & Programming
 ---
 
 # Ai Agents Architect
