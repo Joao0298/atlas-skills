@@ -226,3 +226,7 @@ Or initialize the submodule after cloning:
     git submodule update --init --recursive
 
 The community catalog is a reference library, not an automatic activation of all skills. Imported skills retain their own licensing terms; check each item before adapting or redistributing it. See the [catalog guide](Muse/catalog/README.md) and [snapshot inventory](Muse/catalog/UPSTREAM-SNAPSHOT.md).
+
+## Playbook
+
+The practical guide is available in English and Brazilian Portuguese: [Playbook index](Muse/playbook/README.md) · [English edition](Muse/playbook/PLAYBOOK.md) · [Português (Brasil)](Muse/playbook/PLAYBOOK.pt-BR.md).
