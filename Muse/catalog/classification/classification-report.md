@@ -1,35 +1,104 @@
-# Atlas Skills — classificação do catálogo Muse
+# Atlas Skills — revisão semântica do catálogo Muse
 
-- Skills classificadas: **3.500**
-- Origem: aicodedecode/awesome-muse-skills
-- Commit de origem: 89322ddad41ddfe4ddcf2df9f62d092cd41b3fce
-- Método: classificação heurística por nome, descrição, categoria e caminho.
-- Estado: metadados classificados; conteúdo individual ainda não auditado.
-- Licenças ausentes preservadas como NOT_SPECIFIED_IN_MANIFEST.
-- Variantes fora dos manifestos sinalizadas para revisão.
+- Total processado: **3.500 skills**
+- Fonte: conteúdo dos arquivos SKILL.md, nome, descrição e caminho.
+- Método: pontuação heurística por termos e contexto textual; não é revisão humana nem validação de segurança/licença.
+- Estado: content_scanned_heuristic_requires_human_review.
 
-## Distribuição por categoria
+## Distribuição final
 
-- Orquestração: **164**
-- Engenharia: **316**
-- Automação: **67**
-- Segurança: **63**
-- Dados: **109**
-- Conteúdo: **201**
-- Crescimento: **76**
-- Fundação: **2504**
+- Orquestração: **489**
+- Engenharia: **1073**
+- Automação: **126**
+- Segurança: **140**
+- Dados: **143**
+- Conteúdo: **499**
+- Crescimento: **268**
+- Fundação: **762**
 
-## Origem
+## Revisão da categoria Fundação
+- Fundação após varredura: **762**
+- Skills redistribuídas para outra categoria: **1863**
+- Classificações com baixa confiança: **253**
 
-- skills-imported: **2593**
-- skills: **907**
+## Movimentações entre categorias
 
-- Nomes duplicados para revisão: **109**
+- Automação → Conteúdo: **2**
+- Automação → Crescimento: **1**
+- Automação → Engenharia: **19**
+- Automação → Fundação: **4**
+- Automação → Orquestração: **4**
+- Automação → Segurança: **4**
+- Conteúdo → Crescimento: **6**
+- Conteúdo → Dados: **4**
+- Conteúdo → Engenharia: **35**
+- Conteúdo → Fundação: **24**
+- Conteúdo → Orquestração: **12**
+- Conteúdo → Segurança: **3**
+- Crescimento → Automação: **1**
+- Crescimento → Conteúdo: **11**
+- Crescimento → Engenharia: **3**
+- Crescimento → Fundação: **2**
+- Crescimento → Orquestração: **9**
+- Crescimento → Segurança: **1**
+- Dados → Automação: **1**
+- Dados → Conteúdo: **4**
+- Dados → Crescimento: **11**
+- Dados → Engenharia: **31**
+- Dados → Fundação: **24**
+- Dados → Orquestração: **5**
+- Dados → Segurança: **1**
+- Engenharia → Automação: **2**
+- Engenharia → Conteúdo: **26**
+- Engenharia → Crescimento: **2**
+- Engenharia → Dados: **4**
+- Engenharia → Fundação: **52**
+- Engenharia → Orquestração: **18**
+- Engenharia → Segurança: **9**
+- Fundação → Automação: **88**
+- Fundação → Conteúdo: **333**
+- Fundação → Crescimento: **198**
+- Fundação → Dados: **102**
+- Fundação → Engenharia: **750**
+- Fundação → Orquestração: **313**
+- Fundação → Segurança: **79**
+- Orquestração → Automação: **1**
+- Orquestração → Conteúdo: **6**
+- Orquestração → Crescimento: **1**
+- Orquestração → Engenharia: **24**
+- Orquestração → Fundação: **6**
+- Orquestração → Segurança: **1**
+- Segurança → Dados: **1**
+- Segurança → Engenharia: **8**
+- Segurança → Fundação: **9**
+- Segurança → Orquestração: **3**
 
 ## Arquivos
+- skills-classified.csv — inventário com categoria, categoria secundária, pontuação e termos encontrados.
+- skills-classified.json — inventário estruturado completo.
+- duplicates-review.json — lista de duplicatas preservada.
 
-- skills-classified.csv — inventário tabular completo.
-- skills-classified.json — inventário estruturado.
-- duplicates-review.json — nomes duplicados/variantes.
+## Limitações
+- A classificação é automatizada e baseada em correspondência textual; nomes ambíguos podem gerar erros.
+- Classificações de baixa confiança e categorias Segurança/Orquestração devem passar por revisão humana antes de ativação.
+- Nenhuma skill foi executada nem promovida para o conjunto ativo.
 
-A classificação não certifica segurança, qualidade, licença ou compatibilidade. Não executar skills importadas sem revisão.
+## Licenças lidas diretamente dos arquivos de origem
+
+- Skills com licença declarada: **584**
+- Skills sem licença declarada: **2916**
+- Apache 2.0: **1**
+- Apache-2.0: **24**
+- CC-BY-4.0: **6**
+- CC-BY-4.0 (attribution required — Serge Shima, github.com/smixs/creative-director-skill): **1**
+- Complete terms in LICENSE.txt: **34**
+- GPL-3.0: **1**
+- ISC: **3**
+- MIT: **478**
+- MIT-0: **20**
+- MIT; see LICENSE.md and NOTICE.md: **1**
+- MPL-2.0: **2**
+- PolyForm-Noncommercial-1.0.0: **1**
+- Proprietary. LICENSE.txt has complete terms: **10**
+- See LICENSE file in repository root: **1**
+- UseOnly: **1**
