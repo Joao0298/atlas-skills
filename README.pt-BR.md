@@ -182,3 +182,7 @@ Se já tiver o clone, execute:
     git submodule update --init --recursive
 
 O catálogo é uma biblioteca de referência, não ativa automaticamente todas as skills. As skills importadas mantêm suas próprias licenças: confira os termos de cada item antes de adaptar ou redistribuir. Consulte o [guia do catálogo](Muse/catalog/README.md) e o [inventário do snapshot](Muse/catalog/UPSTREAM-SNAPSHOT.md).
+
+## Playbook / Guia de uso
+
+O guia prático do Atlas está organizado em duas edições: [Índice do playbook](Muse/playbook/README.md) · [English edition](Muse/playbook/PLAYBOOK.md) · [Português (Brasil)](Muse/playbook/PLAYBOOK.pt-BR.md).
