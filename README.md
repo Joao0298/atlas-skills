@@ -270,3 +270,8 @@ The controlled copy has zero Python syntax errors across 727 Python files and ze
 
 - [M2.3 secret/artifact screening](Muse/catalog/classification/m2.3/m2.3-secret-artifact-review.md)
 - [M2.3 upstream patch and instructions](patches/m2.3/README.md)
+
+
+## Search discovery
+
+AI agent skills, Muse skills, ChatGPT agent skills, n8n automation, WhatsApp automation, RAG, evals, prompt engineering, AI security, Next.js, Supabase, data science, workflow automation, agent orchestration, MCP, LangChain, CrewAI, AutoGen, OpenAI agents.
