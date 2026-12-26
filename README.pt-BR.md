@@ -21,6 +21,8 @@ O repositório principal é mantido em **inglês** para alcance internacional. E
 | 11 | `supabase-postgres-best-practices` | PostgreSQL e Supabase | Banco de dados |
 | 12 | `writing-assistant` | Documentação técnica e profissional | Escrita |
 
+O Atlas mantém **33 skills ativas e um alias de compatibilidade** para a avaliação consolidada. Consulte a [auditoria do repositório](AUDIT.md) para escopo e limites da validação.
+
 ## Catálogo completo traduzido
 
 ### Segurança e curadoria
@@ -33,7 +35,7 @@ O repositório principal é mantido em **inglês** para alcance internacional. E
 
 | Skill | Tradução | Prioridade | Abrir |
 |---|---|---|---|
-| `agent-evaluation-and-verification` | Avaliação e verificação de agentes | Core | [SKILL.md](Muse/skills/agent-evaluation-and-verification/SKILL.md) |
+| `agent-evaluation-and-verification` | Alias legado — use `agent-evaluation` | Descontinuado | [Skill canônica](Muse/skills/agent-evaluation/SKILL.md) |
 | `context-and-rag-knowledge-base` | Contexto e base de conhecimento RAG | Core | [SKILL.md](Muse/skills/context-and-rag-knowledge-base/SKILL.md) |
 
 ### Operação
