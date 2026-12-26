@@ -21,7 +21,7 @@ O repositório principal é mantido em **inglês** para alcance internacional. E
 | 11 | `supabase-postgres-best-practices` | PostgreSQL e Supabase | Banco de dados |
 | 12 | `writing-assistant` | Documentação técnica e profissional | Escrita |
 
-O Atlas mantém **33 skills ativas e um alias de compatibilidade** para a avaliação consolidada. Consulte a [auditoria do repositório](AUDIT.md) para escopo e limites da validação.
+O Atlas mantém **40 skills ativas e um alias de compatibilidade** para a avaliação consolidada. Consulte a [auditoria do repositório](AUDIT.md) para escopo e limites da validação.
 
 ## Catálogo completo traduzido
 
@@ -151,3 +151,19 @@ Consulte também o [padrão de segurança e qualidade](Muse/standards/safety-and
 - Conteúdo sempre original, sem prova falsa ou promessa de renda.
 
 [Voltar ao README principal em inglês](README.md)
+
+
+## Novas skills adicionadas em 26/12/2026
+
+Foram incorporadas sete skills selecionadas do catálogo [aicodedecode/awesome-muse-skills](https://github.com/aicodedecode/awesome-muse-skills), após comparação com o inventário do Atlas. A origem, o commit de referência e a licença MIT indicada pelo projeto de origem estão registrados em [Muse/IMPORTS.md](Muse/IMPORTS.md) e em cada arquivo.
+
+| Skill | Utilidade | Arquivo |
+|---|---|---|
+| `aeo-geo` | Otimização para mecanismos de resposta e busca por IA | [Abrir](Muse/skills/aeo-geo/SKILL.md) |
+| `accessibility-design-checker` | Auditoria de acessibilidade e WCAG | [Abrir](Muse/skills/accessibility-design-checker/SKILL.md) |
+| `ai-sdk-ui` | Interfaces de chat com streaming e ferramentas | [Abrir](Muse/skills/ai-sdk-ui/SKILL.md) |
+| `business-analyst` | Requisitos, processos e análise de lacunas | [Abrir](Muse/skills/business-analyst/SKILL.md) |
+| `customer-success` | Onboarding, retenção e sucesso do cliente | [Abrir](Muse/skills/customer-success/SKILL.md) |
+| `docker-pro` | Docker, Compose e boas práticas de imagens | [Abrir](Muse/skills/docker-pro/SKILL.md) |
+| `data-scientist` | Ciência de dados, validação e incerteza | [Abrir](Muse/skills/data-scientist/SKILL.md) |
+
