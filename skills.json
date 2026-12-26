@@ -1,210 +1,212 @@
 {
   "name": "Atlas Skills",
-  "version": "0.2.0",
-  "count": 34,
+  "version": "1.0.0",
+  "count": 41,
+  "catalog_count": 3500,
   "skills": [
     {
       "name": "academy-guide",
       "description": "Choose and complete courses or academies by converting structured learning into practice, projects, and measurable skills. Use for professional development planning.",
-      "category": "Business, Productivity & Documentation",
       "path": "Muse/skills/academy-guide/SKILL.md"
+    },
+    {
+      "name": "accessibility-design-checker",
+      "description": "Audit designs for accessibility with WCAG checklists covering color, type, focus, motion, and content.",
+      "path": "Muse/skills/accessibility-design-checker/SKILL.md"
+    },
+    {
+      "name": "aeo-geo",
+      "description": "\"Optimize content for AI answer engines (AEO/GEO): citation-friendly structure, factual precision, and measuring AI visibility. Use when AI search drives discovery.\"",
+      "path": "Muse/skills/aeo-geo/SKILL.md"
+    },
+    {
+      "name": "agent-evaluation-and-verification",
+      "description": "Compatibility alias for agent-evaluation. Use the canonical skill for all new evaluations.",
+      "path": "Muse/skills/agent-evaluation-and-verification/SKILL.md"
     },
     {
       "name": "agent-evaluation",
       "description": "Benchmark AI agents with task suites, success criteria, failure taxonomy, regression tests, and cost/latency tracking. Use when an agent must prove it works repeatedly.",
-      "category": "Development & Programming",
       "path": "Muse/skills/agent-evaluation/SKILL.md"
-    },
-    {
-      "name": "agent-evaluation-and-verification",
-      "description": "Evaluate agents with golden cases, repeatability, regression tests, cost tracking, and evidence-based completion. Use before publishing or scaling an agent.",
-      "category": "AI Engineering",
-      "path": "Muse/skills/agent-evaluation-and-verification/SKILL.md"
     },
     {
       "name": "agent-memory-systems",
       "description": "Design persistent agent memory with episodic, semantic, and procedural stores, retrieval, consolidation, correction, and forgetting policies. Use when an agent must remain coherent across sessions.",
-      "category": "Development & Programming",
       "path": "Muse/skills/agent-memory-systems/SKILL.md"
     },
     {
       "name": "agent-orchestration",
       "description": "Orchestrate agents at runtime with task routing, scheduling, parallel execution, aggregation, supervision, budgets, and recovery. Use for managed agent fleets.",
-      "category": "Database & Infrastructure",
       "path": "Muse/skills/agent-orchestration/SKILL.md"
     },
     {
       "name": "agents-pro",
       "description": "Design production AI agents with clear architecture, typed tools, planning loops, guardrails, evaluation, and observability. Use when building or reviewing an agent system.",
-      "category": "Development & Programming",
       "path": "Muse/skills/agents-pro/SKILL.md"
     },
     {
       "name": "ai-agents-architect",
       "description": "Architect autonomous and multi-agent systems with perception/action loops, tool design, memory, planning, supervision, and evaluation. Use for agent platform design.",
-      "category": "Automation & WhatsApp",
       "path": "Muse/skills/ai-agents-architect/SKILL.md"
     },
     {
       "name": "ai-engineer",
       "description": "Ship AI features to production with model selection, evals, latency and cost controls, guardrails, monitoring, and iteration. Use for production AI delivery.",
-      "category": "Development & Programming",
       "path": "Muse/skills/ai-engineer/SKILL.md"
     },
     {
       "name": "ai-safety",
       "description": "Practice AI safety across risk assessment, evaluation, deployment safeguards, monitoring, incident response, and governance. Use for responsible AI systems.",
-      "category": "Security & Audit",
       "path": "Muse/skills/ai-safety/SKILL.md"
+    },
+    {
+      "name": "ai-sdk-ui",
+      "description": "Build streaming AI user interfaces with AI SDK patterns — message rendering, tool-call displays, loading states, and optimistic updates. Use when creating chat UIs that stream model output and show agent activity.",
+      "path": "Muse/skills/ai-sdk-ui/SKILL.md"
     },
     {
       "name": "ai-security",
       "description": "Assess AI systems for prompt injection, jailbreaks, data leakage, tool abuse, model extraction, and unsafe autonomy. Use for AI threat modeling and hardening.",
-      "category": "Security & Audit",
       "path": "Muse/skills/ai-security/SKILL.md"
     },
     {
       "name": "ansible-pro",
       "description": "Automate infrastructure with Ansible inventories, playbooks, roles, idempotency, vault-managed secrets, testing, and safe rollout. Use for repeatable server configuration.",
-      "category": "Database & Infrastructure",
       "path": "Muse/skills/ansible-pro/SKILL.md"
     },
     {
       "name": "authority-content-and-conversion",
       "description": "Create authority and conversion content from verifiable proof with one CTA and measurable outcomes. Use for Instagram, landing pages, newsletters, and organic campaigns.",
-      "category": "Business & Content",
       "path": "Muse/skills/authority-content-and-conversion/SKILL.md"
+    },
+    {
+      "name": "business-analyst",
+      "description": "Perform business analysis — requirements gathering, process mapping, gap analysis, and stakeholder-ready documentation.",
+      "path": "Muse/skills/business-analyst/SKILL.md"
     },
     {
       "name": "business-marketing-strategy",
       "description": "Design business and marketing strategy from audience, offer, channel, proof, economics, and measurable experiments. Use for growth planning without false promises.",
-      "category": "Business, Productivity & Documentation",
       "path": "Muse/skills/business-marketing-strategy/SKILL.md"
     },
     {
       "name": "context-and-rag-knowledge-base",
       "description": "Design context and RAG systems with provenance, domain separation, freshness, and high-signal retrieval. Use for knowledge bases and profession-specific agents.",
-      "category": "AI Engineering",
       "path": "Muse/skills/context-and-rag-knowledge-base/SKILL.md"
+    },
+    {
+      "name": "customer-success",
+      "description": "Run customer success — onboarding, health scoring, retention plays, expansion, and churn prevention.",
+      "path": "Muse/skills/customer-success/SKILL.md"
+    },
+    {
+      "name": "data-scientist",
+      "description": "Run the data science workflow end to end — framing, exploration, feature engineering, modeling, validation, and communicating results. Use when turning raw data into decisions or predictions.",
+      "path": "Muse/skills/data-scientist/SKILL.md"
+    },
+    {
+      "name": "docker-pro",
+      "description": "Docker guidance — Dockerfile best practices, multi-stage builds, Compose, networking, volumes, and image security.",
+      "path": "Muse/skills/docker-pro/SKILL.md"
     },
     {
       "name": "ethical-trend-radar",
       "description": "Collect and score public trend signals for startups, digital products, automation, agents, and AI with source and date. Use for weekly market radar work.",
-      "category": "Research",
       "path": "Muse/skills/ethical-trend-radar/SKILL.md"
     },
     {
       "name": "n8n-code-javascript",
       "description": "Write, review, and debug JavaScript in n8n Code nodes with safe data handling and testable transformations. Use when a workflow needs custom code.",
-      "category": "Automation & WhatsApp",
       "path": "Muse/skills/n8n-code-javascript/SKILL.md"
     },
     {
       "name": "n8n-validation-expert",
       "description": "Diagnose n8n workflow validation errors and warnings, distinguish real defects from false positives, and verify fixes. Use when a workflow will not activate or execute cleanly.",
-      "category": "Automation & WhatsApp",
       "path": "Muse/skills/n8n-validation-expert/SKILL.md"
     },
     {
       "name": "n8n-workflow-patterns",
       "description": "Build maintainable n8n workflows with trigger patterns, sub-workflows, error handling, credentials, idempotency, and observability. Use for professional automation.",
-      "category": "Automation & WhatsApp",
       "path": "Muse/skills/n8n-workflow-patterns/SKILL.md"
     },
     {
       "name": "nextjs-pro",
       "description": "Build and review idiomatic Next.js applications with App Router, Server Components, data fetching, caching, security, and production deployment. Use for professional web development.",
-      "category": "Development & Programming",
       "path": "Muse/skills/nextjs-pro/SKILL.md"
     },
     {
       "name": "nextjs-supabase-auth",
       "description": "Integrate Supabase Auth with Next.js App Router using secure sessions, server authorization, protected routes, and tested login flows. Use for authenticated web apps.",
-      "category": "Database & Infrastructure",
       "path": "Muse/skills/nextjs-supabase-auth/SKILL.md"
     },
     {
       "name": "safe-n8n-whatsapp-automation",
       "description": "Design safe n8n and WhatsApp automations with idempotency, observability, secret storage, human handoff, and official platform routes. Use for business workflows and support agents.",
-      "category": "Automation",
       "path": "Muse/skills/safe-n8n-whatsapp-automation/SKILL.md"
     },
     {
       "name": "safe-skill-curation",
       "description": "Validate and adapt third-party agent skills without executing repository code or expanding permissions. Use when reviewing GitHub skill catalogs or external SKILL.md files.",
-      "category": "Safety & Curation",
       "path": "Muse/skills/safe-skill-curation/SKILL.md"
     },
     {
       "name": "scheduled-publishing-with-approval-gates",
       "description": "Operate scheduled publishing without false success, duplicate posts, or blind retries. Use for social posts, newsletters, and approval-gated jobs.",
-      "category": "Operations",
       "path": "Muse/skills/scheduled-publishing-with-approval-gates/SKILL.md"
     },
     {
       "name": "security-review",
       "description": "Review code and systems for authentication, authorization, input handling, secrets, APIs, payments, and sensitive data. Use before release or after security-sensitive changes.",
-      "category": "Security & Audit",
       "path": "Muse/skills/security-review/SKILL.md"
     },
     {
       "name": "supabase-postgres-best-practices",
       "description": "Design and optimize PostgreSQL and Supabase schemas, indexes, queries, RLS, migrations, and performance. Use for production data layers.",
-      "category": "Database & Infrastructure",
       "path": "Muse/skills/supabase-postgres-best-practices/SKILL.md"
     },
     {
       "name": "web-scraper",
       "description": "Extract public web information responsibly with selectors, pagination, robots.txt, rate limits, provenance, and copyright awareness. Use for permitted research and monitoring.",
-      "category": "Business, Productivity & Documentation",
       "path": "Muse/skills/web-scraper/SKILL.md"
     },
     {
       "name": "webapp-testing",
       "description": "Test web applications with a balanced test pyramid, critical journeys, flaky-test control, and CI evidence. Use before release or after risky changes.",
-      "category": "Development & Programming",
       "path": "Muse/skills/webapp-testing/SKILL.md"
     },
     {
       "name": "weekly-review",
       "description": "Run a weekly review that closes open loops, checks projects and calendar, measures outcomes, and chooses next priorities. Use for project and personal operating systems.",
-      "category": "Business, Productivity & Documentation",
       "path": "Muse/skills/weekly-review/SKILL.md"
     },
     {
       "name": "whatsapp-pro",
       "description": "Use WhatsApp for business through official routes with compliant messaging, support flows, opt-out, and human handoff. Use for customer communication and sales support.",
-      "category": "Automation & WhatsApp",
       "path": "Muse/skills/whatsapp-pro/SKILL.md"
     },
     {
       "name": "workflow-automation",
       "description": "Architect reliable workflow automation with triggers, state, idempotency, error handling, observability, and human gates. Use for repetitive business processes.",
-      "category": "Automation & WhatsApp",
       "path": "Muse/skills/workflow-automation/SKILL.md"
     },
     {
       "name": "writing-assistant",
       "description": "Draft and edit professional documentation while preserving voice, facts, structure, and audience fit. Use for technical writing, proposals, reports, and business communication.",
-      "category": "Business, Productivity & Documentation",
       "path": "Muse/skills/writing-assistant/SKILL.md"
     },
     {
       "name": "xdr-pro",
       "description": "Operate extended detection and response by correlating endpoint, identity, network, email, and cloud telemetry into investigated incidents. Use for security operations.",
-      "category": "Security & Audit",
       "path": "Muse/skills/xdr-pro/SKILL.md"
     },
     {
       "name": "zero-trust-architect",
       "description": "Design zero-trust architecture with identity-centric access, least privilege, micro-segmentation, continuous verification, and phased migration. Use for modern infrastructure security.",
-      "category": "Security & Audit",
       "path": "Muse/skills/zero-trust-architect/SKILL.md"
     },
     {
       "name": "zod-pro",
       "description": "Validate data with Zod schemas, coercion, transforms, discriminated unions, and shared client/server contracts. Use for runtime validation in TypeScript systems.",
-      "category": "Development & Programming",
       "path": "Muse/skills/zod-pro/SKILL.md"
     }
   ]

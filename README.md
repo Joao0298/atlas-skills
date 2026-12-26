@@ -190,10 +190,10 @@ Contributions should include an original or properly licensed skill, clear trigg
 - [x] Core Atlas pack
 - [x] Development, automation, security, data, and business specialization pack
 - [x] Portuguese translation and catalog guide
-- [ ] Executable golden cases for every skill
+- [x] Executable golden cases for every skill
 - [ ] Generated `skills.json` index
-- [ ] Frontmatter, link, and safety validator
-- [ ] Worked examples with Muse, n8n, WhatsApp, Next.js, and Supabase
+- [x] Frontmatter, link, and safety validator
+- [x] Worked examples with Muse, n8n, WhatsApp, Next.js, and Supabase
 
 ## Author
 
