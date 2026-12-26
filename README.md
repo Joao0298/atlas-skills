@@ -1,6 +1,6 @@
 # Muse — Atlas Skills
 
-![Skill files](https://img.shields.io/badge/skill--files-41-0ea5e9)
+![Skill files](https://img.shields.io/badge/active--skill--files-41-0ea5e9)
 ![Language](https://img.shields.io/badge/repository-English-2563eb)
 ![Portuguese guide](https://img.shields.io/badge/guia-Portugu%C3%AAs-16a34a)
 ![PRs Welcome](https://img.shields.io/badge/PRs-welcome-f59e0b)
@@ -211,3 +211,18 @@ Seven additional skills were reviewed and imported from [aicodedecode/awesome-mu
 | [`docker-pro`](Muse/skills/docker-pro/SKILL.md) | Docker and Compose engineering |
 | [`data-scientist`](Muse/skills/data-scientist/SKILL.md) | Data science workflow and model validation |
 
+
+
+## Complete community catalog
+
+The active Atlas collection remains **40 canonical skills plus one compatibility alias** under [Muse/skills/](Muse/skills/). The complete upstream [Awesome Muse Skills](https://github.com/aicodedecode/awesome-muse-skills) catalog is now linked as a pinned Git submodule at [Muse/catalog/awesome-muse-skills/](Muse/catalog/awesome-muse-skills/). Its checked-out tree contains **3,500 SKILL.md files**: 907 original skills and 2,593 imported skills. The upstream manifest lists 2,560 imported entries; 33 nested variants are present in the tree but not in that manifest.
+
+Clone with:
+
+    git clone --recurse-submodules https://github.com/Joao0298/atlas-skills.git
+
+Or initialize the submodule after cloning:
+
+    git submodule update --init --recursive
+
+The community catalog is a reference library, not an automatic activation of all skills. Imported skills retain their own licensing terms; check each item before adapting or redistributing it. See the [catalog guide](Muse/catalog/README.md) and [snapshot inventory](Muse/catalog/UPSTREAM-SNAPSHOT.md).

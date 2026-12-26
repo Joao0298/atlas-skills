@@ -167,3 +167,18 @@ Foram incorporadas sete skills selecionadas do catálogo [aicodedecode/awesome-m
 | `docker-pro` | Docker, Compose e boas práticas de imagens | [Abrir](Muse/skills/docker-pro/SKILL.md) |
 | `data-scientist` | Ciência de dados, validação e incerteza | [Abrir](Muse/skills/data-scientist/SKILL.md) |
 
+
+
+## Catálogo comunitário completo
+
+O conjunto ativo do Atlas continua com **40 skills canônicas e um alias de compatibilidade** em [Muse/skills/](Muse/skills/). O catálogo completo [Awesome Muse Skills](https://github.com/aicodedecode/awesome-muse-skills) foi conectado como submódulo Git fixado em [Muse/catalog/awesome-muse-skills/](Muse/catalog/awesome-muse-skills/). A árvore verificada contém **3.500 arquivos SKILL.md**: 907 skills originais e 2.593 importadas. O manifesto upstream lista 2.560 importadas; há 33 variantes aninhadas adicionais no repositório.
+
+Clone o Atlas com:
+
+    git clone --recurse-submodules https://github.com/Joao0298/atlas-skills.git
+
+Se já tiver o clone, execute:
+
+    git submodule update --init --recursive
+
+O catálogo é uma biblioteca de referência, não ativa automaticamente todas as skills. As skills importadas mantêm suas próprias licenças: confira os termos de cada item antes de adaptar ou redistribuir. Consulte o [guia do catálogo](Muse/catalog/README.md) e o [inventário do snapshot](Muse/catalog/UPSTREAM-SNAPSHOT.md).

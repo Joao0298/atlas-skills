@@ -69,3 +69,10 @@ The repository includes an MIT license. That license can only be applied to mate
 **Structural review: passed with documentation and taxonomy findings.**  
 **Behavioral validation: pending.**  
 **Production activation: not authorized by this audit.**
+
+
+## Addendum — complete upstream catalog linked (2026-12-26)
+
+The earlier audit covered the then-current Atlas-authored/curated skill set only. The upstream aicodedecode/awesome-muse-skills repository has since been inspected and added as a pinned Git submodule at commit 89322ddad41ddfe4ddcf2df9f62d092cd41b3fce. Its tree contains 3,500 SKILL.md files (907 original and 2,593 imported), while the upstream manifests list 907 and 2,560 respectively. The 33 extra imported files are nested variants; 96 names occur in both manifests.
+
+The imported manifest leaves 1,562 license values unspecified; some other entries refer to separate license files or identify proprietary terms. The upstream collection is therefore linked, not bulk relicensed or copied into Atlas-authored content. The 40 canonical Atlas skills plus one compatibility alias remain the active set. No upstream scripts or workflows were executed, and individual behavioral validation of the 3,500 skills remains out of scope. See Muse/catalog/UPSTREAM-SNAPSHOT.md.

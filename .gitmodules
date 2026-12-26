@@ -1,0 +1,3 @@
+[submodule "Muse/catalog/awesome-muse-skills"]
+	path = Muse/catalog/awesome-muse-skills
+	url = https://github.com/aicodedecode/awesome-muse-skills.git

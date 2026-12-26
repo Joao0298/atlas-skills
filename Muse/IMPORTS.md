@@ -25,3 +25,10 @@ Upstream README states that original skills under `skills/` are MIT-licensed. Co
 - Similar scopes were considered; this batch adds distinct capabilities rather than duplicating Atlas's n8n, RAG, agent-evaluation, or content-conversion skills.
 - Imported text is instructional Markdown. No upstream scripts, installers, binaries, or workflows were copied or executed.
 - Structural review was performed; no behavioral execution or independent validation of every technical claim is implied.
+
+
+## Complete upstream catalog reference — 2026-12-26
+
+The full [aicodedecode/awesome-muse-skills](https://github.com/aicodedecode/awesome-muse-skills) repository is linked as a pinned Git submodule at [Muse/catalog/awesome-muse-skills](catalog/awesome-muse-skills/), commit 89322ddad41ddfe4ddcf2df9f62d092cd41b3fce. The checked-out tree contains 907 original and 2,593 imported SKILL.md files (3,500 total). The upstream imported manifest lists 2,560 entries; 33 additional nested variants exist in the tree. See [catalog/UPSTREAM-SNAPSHOT.md](catalog/UPSTREAM-SNAPSHOT.md) for the inventory and licensing caveats.
+
+This is a reference catalog, not an activation of every upstream skill. The active Atlas set remains 40 canonical skills plus one compatibility alias under Muse/skills/. The submodule preserves upstream paths and licensing; no upstream executable or workflow was run.
