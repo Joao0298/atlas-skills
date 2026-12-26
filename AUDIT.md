@@ -6,7 +6,7 @@
 
 ## Executive result
 
-- 34 `SKILL.md` files found in the recursive Git tree.
+- 34 `SKILL.md` files found in the recursive Git tree: 33 active skills and one compatibility alias.
 - All 34 files were readable UTF-8 Markdown with YAML-style frontmatter.
 - No executable code blocks were found in the 34 skill files. The skills are instruction documents, not runnable plugins or scripts.
 - The repository tree contains no tracked `.js`, `.ts`, `.py`, `.sh`, or workflow automation source files. This audit therefore does not claim to have executed or tested software code.
@@ -15,15 +15,17 @@
 
 ## Findings to address
 
-### 1. Duplicate evaluation capability
+### 1. Evaluation capability — resolved
 
-`agent-evaluation` and `agent-evaluation-and-verification` substantially overlap. Keep one canonical evaluation skill and make the other a compatibility pointer, or merge their unique procedures and remove the duplicate from active recommendations.
+`agent-evaluation` is now the canonical evaluation skill and includes the distinct procedures from the older evaluation guide. `agent-evaluation-and-verification` is retained only as a compatibility alias pointing to the canonical file; it is not an independent active skill.
 
 ### 2. Category metadata
 
-The current skill frontmatter uses several legacy group labels rather than the ten-category reference taxonomy. Two assignments are clearly misleading:
-- `ai-agents-architect` is categorized as Automation & WhatsApp, although its scope is agent architecture.
-- `agent-orchestration` is categorized as Database & Infrastructure, although its scope is agent orchestration.
+The current skill frontmatter uses several legacy group labels rather than the ten-category reference taxonomy. Two misleading assignments were corrected during this audit:
+- `ai-agents-architect` now uses Development & Programming.
+- `agent-orchestration` now uses Development & Programming.
+
+Other frontmatter category labels remain legacy groupings; use the category map for the ten-category audience taxonomy.
 
 Use [the category map](Muse/catalog/CATEGORY-MAP.md) as the canonical classification guide. Cross-cutting security and governance tags should remain separate from the ten audience categories.
 
