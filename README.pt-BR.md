@@ -112,6 +112,17 @@ O repositório principal é mantido em **inglês** para alcance internacional. E
 | `business-marketing-strategy` | Estratégia de negócios e marketing | Medium | [SKILL.md](Muse/skills/business-marketing-strategy/SKILL.md) |
 | `web-scraper` | Extração responsável de dados web | High | [SKILL.md](Muse/skills/web-scraper/SKILL.md) |
 
+## Mapa de categorias e modelos prontos
+
+O catálogo comunitário de referência é diferente do conjunto de skills mantido no Atlas. Consulte o [mapa das 10 categorias](Muse/catalog/CATEGORY-MAP.md) para ver cobertura, lacunas e trilhas iniciais. Os números do snapshot foram fornecidos como referência de planejamento e ainda não foram verificados diretamente na fonte original.
+
+Modelos de workflow:
+- [A — Criador de Reels e conteúdo curto](Muse/workflows/video-content-creator.md)
+- [B — Crescimento de pequeno negócio e site](Muse/workflows/small-business-growth.md)
+- [C — Da pesquisa à publicação](Muse/workflows/research-to-publish.md)
+
+Consulte também o [padrão de segurança e qualidade](Muse/standards/safety-and-quality.md) e a [auditoria do repositório](AUDIT.md).
+ 
 ## Glossário rápido
 
 | Inglês | Português prático |
