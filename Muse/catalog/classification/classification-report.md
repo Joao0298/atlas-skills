@@ -102,3 +102,17 @@
 - Proprietary. LICENSE.txt has complete terms: **10**
 - See LICENSE file in repository root: **1**
 - UseOnly: **1**
+
+
+## M2.1 — Inspeção estática de código (26/12/2026)
+
+- Escopo: **629 skills** de Orquestração e Segurança.
+- Arquivos de código/configuração reconhecidos e inspecionados: **141**.
+- Pastas de skills ausentes: **0**.
+- Achados contextuais: **9** — 2 HIGH e 7 MEDIUM.
+- As 7 operações de remoção foram revisadas no contexto; parecem limitadas a diretórios temporários, sandbox ou pacote explicitamente controlado.
+- Os 2 achados HIGH são riscos operacionais em skill-comply: execução de agente com ferramenta Bash sem isolamento de SO demonstrado e comandos npm/pip com argumentos de cenário.
+- Uma checagem AST adicional analisou **727 arquivos Python** do submódulo completo e encontrou 2 erros de sintaxe em skills da categoria Engenharia, fora do escopo M2.1: ui-design-system (linha 64) e brenda-database (linha 559).
+- Nenhum código foi executado, nenhuma dependência instalada e nenhuma skill ativada.
+- Relatórios detalhados: classificação/m2.1/m2.1-code-audit-report.md, m2.1-manual-review.md, code-findings.csv, code-findings.json, skills-code-inventory.csv e python-syntax-review.json.
+- A inspeção é estática e não constitui certificação de segurança.

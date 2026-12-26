@@ -1,0 +1,15 @@
+{
+  "python_files_checked": 727,
+  "syntax_errors": [
+    {
+      "file": "Muse\\catalog\\awesome-muse-skills\\skills-imported\\ui-design-system\\scripts\\design_token_generator.py",
+      "line": 64,
+      "error": "unterminated string literal (detected at line 64)"
+    },
+    {
+      "file": "Muse\\catalog\\awesome-muse-skills\\skills-imported\\brenda-database\\scripts\\brenda_queries.py",
+      "line": 559,
+      "error": "invalid syntax"
+    }
+  ]
+}

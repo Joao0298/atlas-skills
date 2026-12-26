@@ -1,0 +1,10 @@
+﻿skill,skill_path,file,line,rule,severity,evidence
+book-to-skill,skills-imported/book-to-skill/SKILL.md,skills-imported/book-to-skill/scripts/extract_document.py,189,filesystem_destructive_operation,MEDIUM,"os.unlink(name, **opener_kwargs)"
+book-to-skill,skills-imported/book-to-skill/SKILL.md,skills-imported/book-to-skill/scripts/skill_plugin_emitter.py,450,filesystem_destructive_operation,MEDIUM,shutil.rmtree(package_root)
+book-to-skill,skills-imported/book-to-skill/SKILL.md,skills-imported/book-to-skill/scripts/skill_plugin_emitter.py,467,filesystem_destructive_operation,MEDIUM,shutil.rmtree(package_root)
+skill-comply,skills-imported/skill-comply/SKILL.md,skills-imported/skill-comply/scripts/runner.py,105,filesystem_destructive_operation,MEDIUM,shutil.rmtree(sandbox_dir)
+skill-security-auditor,skills-imported/skill-security-auditor/SKILL.md,skills-imported/skill-security-auditor/scripts/skill_security_auditor.py,942,filesystem_destructive_operation,MEDIUM,"shutil.rmtree(tmp_dir, ignore_errors=True)  # noqa: SEC-AUDITOR"
+skill-security-auditor,skills-imported/skill-security-auditor/SKILL.md,skills-imported/skill-security-auditor/scripts/skill_security_auditor.py,1070,filesystem_destructive_operation,MEDIUM,"shutil.rmtree(cleanup_dir, ignore_errors=True)  # noqa: SEC-AUDITOR"
+skill-security-auditor,skills-imported/skill-security-auditor/SKILL.md,skills-imported/skill-security-auditor/scripts/skill_security_auditor.py,954,filesystem_destructive_operation,MEDIUM,"shutil.rmtree(tmp_dir, ignore_errors=True)  # noqa: SEC-AUDITOR"
+skill-comply,skills-imported/skill-comply/SKILL.md,skills-imported/skill-comply/scripts/runner.py,56,agent_shell_tool_without_os_sandbox_boundary,HIGH,"--allowedTools Read,Write,Edit,Bash,Glob,Grep; cwd and --add-dir are not OS-level sandboxing."
+skill-comply,skills-imported/skill-comply/SKILL.md,skills-imported/skill-comply/scripts/runner.py,18,package_manager_setup_commands_with_untrusted_arguments,HIGH,"ALLOWED_SETUP_EXECUTABLES includes npm and pip; setup command arguments are passed to subprocess.run(parts, cwd=sandbox_dir)."
