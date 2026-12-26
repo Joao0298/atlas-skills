@@ -146,3 +146,10 @@ See:
 
 
 M2.1 carry-forward: two additional HIGH operational concerns remain open in skill-comply (Bash without demonstrated OS-level sandboxing; npm/pip setup commands with scenario-controlled arguments). These are separate from the 18 M2.2 line-level indicators and are documented in m2.1/m2.1-manual-review.md.
+
+
+## M2.3 — controlled remediation
+
+A full controlled copy of the 3,500-skill catalog was created at Muse/catalog/atlas-skills-remediated/, preserving the pinned upstream submodule. M2.1/M2.2 HIGH execution risks were mitigated with fail-closed behavior, argv-based shell-free launching, Bash removal, restricted setup commands, and a digest-pinned Docker execution gate. Two syntax defects and one pre-existing reward-preset reference defect were corrected. The typescript-expert shell-based diagnostic helper was also rewritten. Verification: 727 Python files, zero syntax errors; zero catalog-wide Python AST matches for exec/eval, os.system/os.popen, and subprocess shell=True; 13 Atlas unit tests and 21 skill-comply tests passed. No skill workload was executed, no dependencies were installed, and no Docker image was built or run. See docs/m2.3-remediation.md and Muse/catalog/classification/m2.3/.
+
+M2.3 also screened 9,265 text files in the controlled copy for high-confidence credential filenames, private-key blocks, and common provider token formats; zero indicators were found. This is a bounded pattern scan, not exhaustive secret detection. Evidence is in m2.3/m2.3-secret-artifact-review.json.

@@ -255,3 +255,18 @@ The upstream Muse catalog is preserved as a pinned submodule, separate from the 
 - [Patch instructions](patches/README.md)
 
 Static review is not runtime certification. Imported skills remain inactive unless individually reviewed and explicitly selected.
+
+
+## M2.3 — controlled remediated catalog
+
+Atlas now includes a separate, full working copy of the pinned 3,500-skill Muse catalog at Muse/catalog/atlas-skills-remediated/. The original upstream submodule remains unchanged. The controlled copy contains the M2.3 fixes and retains the upstream license and per-skill notice files.
+
+- [M2.3 remediation report](docs/m2.3-remediation.md)
+- [M2.3 verification report](Muse/catalog/classification/m2.3/m2.3-verification-report.md)
+- [Machine-readable verification](Muse/catalog/classification/m2.3/m2.3-verification.json)
+- [Controlled-copy provenance](Muse/catalog/atlas-skills-remediated/ATLAS-REMEDIATION.json)
+
+The controlled copy has zero Python syntax errors across 727 Python files and zero catalog-wide AST matches for exec/eval, os.system/os.popen, or subprocess shell=True. This is static evidence, not a security certification. The skill-comply runner remains disabled until a reviewed digest-pinned Docker image is configured and tested.
+
+- [M2.3 secret/artifact screening](Muse/catalog/classification/m2.3/m2.3-secret-artifact-review.md)
+- [M2.3 upstream patch and instructions](patches/m2.3/README.md)

@@ -1,0 +1,44 @@
+{
+  "summary": {
+    "upstream_commit_expected": "89322ddad41ddfe4ddcf2df9f62d092cd41b3fce",
+    "catalog_skill_records": 3500,
+    "missing_skill_files_in_controlled_copy": 0,
+    "python_files_compile_scanned": 727,
+    "python_syntax_errors": 0,
+    "dynamic_or_shell_high_patterns_catalog_wide": 0,
+    "targeted_controls": {
+      "generated_code_not_executed_in_reward_library": true,
+      "webapp_launcher_uses_shell_false": true,
+      "skill_comply_fail_closed_docker_and_no_bash": true
+    },
+    "modified_upstream_file_copies": [
+      "skills-imported/post-training-grpo-rl-training/examples/reward_functions_library.py",
+      "skills-imported/post-training-grpo-rl-training/SKILL.md",
+      "skills-imported/webapp-testing/scripts/with_server.py",
+      "skills-imported/webapp-testing/SKILL.md",
+      "skills-imported/skill-comply/scripts/runner.py",
+      "skills-imported/skill-comply/SKILL.md",
+      "skills-imported/skill-comply/tests/test_runner.py",
+      "skills-imported/typescript-expert/scripts/ts_diagnostic.py",
+      "skills-imported/ui-design-system/scripts/design_token_generator.py",
+      "skills-imported/brenda-database/scripts/brenda_queries.py"
+    ],
+    "provenance_file_exists": true,
+    "secret_scan_text_files": 9265,
+    "high_confidence_secret_indicators": 0,
+    "skill_workloads_executed": false,
+    "targeted_tests_executed": true,
+    "dependencies_installed": false,
+    "docker_image_built_or_run": false,
+    "limitations": [
+      "Static AST checks are not a complete security proof.",
+      "The Docker runner requires a reviewed image pinned by sha256 digest; no image was built or run in this milestone.",
+      "Docker bridge networking allows outbound access; host/network egress controls remain necessary.",
+      "The container's isolation depends on the Docker daemon/runtime and host configuration."
+    ],
+    "secret_scan_limit": "High-confidence filename and common token/private-key patterns only; not exhaustive."
+  },
+  "missing_skill_files": [],
+  "syntax_errors": [],
+  "high_patterns": []
+}

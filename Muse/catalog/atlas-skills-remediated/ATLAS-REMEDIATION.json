@@ -1,0 +1,56 @@
+{
+  "project": "Atlas Skills controlled remediated catalog",
+  "upstream_repository": "https://github.com/aicodedecode/awesome-muse-skills",
+  "upstream_commit": "89322ddad41ddfe4ddcf2df9f62d092cd41b3fce",
+  "upstream_tree_preserved": true,
+  "controlled_copy": "Muse/catalog/atlas-skills-remediated",
+  "changes": [
+    "Remove in-process execution of generated Python; default code reward fails closed.",
+    "Add static-only code-block and AST syntax reward helpers; repair undefined reward preset references.",
+    "Use JSON argv arrays, explicit workspace-relative working directories, and shell=False in webapp-testing server helper.",
+    "Require a reviewed sha256-pinned Docker image for skill-comply execution; use --pull=never.",
+    "Remove Bash tool permission and arbitrary package-manager setup commands from skill-comply.",
+    "Restrict scenario setup to relative mkdir/touch operations with traversal and symlink checks.",
+    "Replace shell-based TypeScript diagnostics with argv-based shell=False calls and Python-native source scanning; remove npx auto-install.",
+    "Fix two Python syntax errors in the controlled copy only."
+  ],
+  "runtime_validation": "No skill workload or model-generated code was executed. Targeted unit tests ran against remediated helper code. No dependencies were installed and no Docker image was built or launched.",
+  "modified_files": [
+    "skills-imported/post-training-grpo-rl-training/examples/reward_functions_library.py",
+    "skills-imported/post-training-grpo-rl-training/SKILL.md",
+    "skills-imported/webapp-testing/scripts/with_server.py",
+    "skills-imported/webapp-testing/SKILL.md",
+    "skills-imported/skill-comply/scripts/runner.py",
+    "skills-imported/skill-comply/SKILL.md",
+    "skills-imported/skill-comply/tests/test_runner.py",
+    "skills-imported/typescript-expert/scripts/ts_diagnostic.py",
+    "skills-imported/ui-design-system/scripts/design_token_generator.py",
+    "skills-imported/brenda-database/scripts/brenda_queries.py"
+  ],
+  "verification": {
+    "skill_records": 3500,
+    "missing_skill_files": 0,
+    "python_files_compile_checked": 727,
+    "python_syntax_errors": 0,
+    "catalog_wide_python_ast_exec_eval_os_shell_or_subprocess_shell_true_matches": 0,
+    "atlas_unit_tests_passed": 13,
+    "skill_comply_tests_passed": 21,
+    "skill_workloads_executed": false,
+    "dependencies_installed": false,
+    "docker_image_built_or_run": false,
+    "secret_scan_text_files": 9265,
+    "high_confidence_secret_indicators": 0,
+    "secret_scan_limit": "High-confidence patterns only; not exhaustive."
+  },
+  "residuals": [
+    "Build and review a digest-pinned skill-comply Docker image before enabling scenario execution.",
+    "Apply host/network egress controls because the runner uses bridge networking for the model API.",
+    "Complete per-skill license compatibility review and non-Python/runtime validation."
+  ],
+  "patch": {
+    "path": "patches/m2.3/atlas-m2.3-remediation.patch.gz",
+    "changed_upstream_files": 10,
+    "git_apply_check": "passed against pinned upstream submodule; check only, not applied",
+    "format": "gzip-compressed unified diff"
+  }
+}

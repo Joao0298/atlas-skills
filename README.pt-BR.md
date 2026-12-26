@@ -198,3 +198,18 @@ O catálogo upstream do Muse é preservado como submódulo fixado em uma revisã
 - [Instruções dos patches](patches/README.md)
 
 A revisão estática não certifica o comportamento em execução. As skills importadas permanecem inativas até serem revisadas individualmente e selecionadas explicitamente.
+
+
+## M2.3 — catálogo controlado com correções
+
+O Atlas agora inclui uma cópia completa e separada do catálogo Muse fixado em uma revisão específica, em Muse/catalog/atlas-skills-remediated/. O submódulo upstream original permanece intacto. A cópia controlada contém as correções do M2.3 e preserva os arquivos de licença e avisos individuais da origem.
+
+- [Relatório de remediação M2.3](docs/m2.3-remediation.md)
+- [Relatório de verificação M2.3](Muse/catalog/classification/m2.3/m2.3-verification-report.md)
+- [Verificação em JSON](Muse/catalog/classification/m2.3/m2.3-verification.json)
+- [Proveniência da cópia controlada](Muse/catalog/atlas-skills-remediated/ATLAS-REMEDIATION.json)
+
+A cópia controlada não apresenta erros de sintaxe Python nos 727 arquivos analisados e não contém correspondências AST para exec/eval, os.system/os.popen ou subprocess shell=True em Python. Isso é evidência estática, não certificação de segurança. O executor skill-comply permanece bloqueado até que uma imagem Docker revisada e fixada por digest seja configurada e testada.
+
+- [Verificação de segredos e artefatos M2.3](Muse/catalog/classification/m2.3/m2.3-secret-artifact-review.md)
+- [Patch M2.3 para a origem e instruções](patches/m2.3/README.md)

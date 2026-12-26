@@ -90,3 +90,18 @@ Six unit tests for the Atlas static analyzer pass. No imported code, installer, 
 
 
 The earlier M2.1 review also retains two additional HIGH operational concerns in skill-comply: Bash access without demonstrated OS-level sandboxing, and npm/pip setup commands accepting scenario-controlled arguments. These are separate from the 18 M2.2 line-level indicators and remain open. See Muse/catalog/classification/m2.1/m2.1-manual-review.md.
+
+
+## M2.3 — controlled catalog remediation (2026-12-26)
+
+- A full 3,500-skill working copy is stored at Muse/catalog/atlas-skills-remediated/; the pinned upstream submodule remains unchanged.
+- Four M2.1/M2.2 HIGH risk patterns were mitigated in the controlled copy: model-generated in-process Python execution, shell=True server launch, Bash permission without OS isolation, and scenario-controlled npm/pip setup commands.
+- Two Python syntax errors were fixed in the controlled copy. An additional pre-existing undefined reward-function reference was repaired with static-only implementations.
+- The typescript-expert diagnostic script was also rewritten to use shell=False and no package auto-install.
+- 727 Python files compile-checked with zero syntax errors; catalog-wide AST checks for exec/eval, os.system/os.popen, and subprocess shell=True returned zero.
+- Atlas tests: 13 passed; skill-comply tests: 21 passed.
+- No skill workload was run; no dependencies were installed; no Docker image was built or launched. skill-comply remains fail-closed until a reviewed digest-pinned image is configured and tested.
+- Residual: Docker bridge network egress, host Docker daemon/runtime trust, full license review, and non-Python/runtime validation remain open.
+
+See docs/m2.3-remediation.md and Muse/catalog/classification/m2.3/.
+- A high-confidence secret/artifact screen inspected 9,265 text files in the controlled copy and found zero sensitive-filename, private-key, or common-token indicators. This check is not exhaustive.
