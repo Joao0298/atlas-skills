@@ -1,6 +1,6 @@
 # Muse — Atlas Skills
 
-![Skill files](https://img.shields.io/badge/skill--files-34-0ea5e9)
+![Skill files](https://img.shields.io/badge/skill--files-41-0ea5e9)
 ![Language](https://img.shields.io/badge/repository-English-2563eb)
 ![Portuguese guide](https://img.shields.io/badge/guia-Portugu%C3%AAs-16a34a)
 ![PRs Welcome](https://img.shields.io/badge/PRs-welcome-f59e0b)
@@ -51,7 +51,7 @@ and a safe test plan before production.
 | 11 | [`supabase-postgres-best-practices`](Muse/skills/supabase-postgres-best-practices/SKILL.md) | Database |
 | 12 | [`writing-assistant`](Muse/skills/writing-assistant/SKILL.md) | Technical documentation |
 
-The repository currently contains **33 active skills plus one compatibility alias** for the consolidated evaluation skill. See [AUDIT.md](AUDIT.md) for scope and validation limits.
+The repository currently contains **40 active skills plus one compatibility alias** for the consolidated evaluation skill. See [AUDIT.md](AUDIT.md) for scope and validation limits.
 
 ## Catalog by category
 
@@ -195,3 +195,19 @@ Contributions should include an original or properly licensed skill, clear trigg
 This is an independent project and is not affiliated with, endorsed by, or sponsored by Meta. Muse is a trademark of its respective owner. Review and adapt every skill before automating external actions.
 
 **Keywords:** Muse skills, agent skills, AI agents, n8n, WhatsApp automation, Next.js, Supabase, PostgreSQL, AI security, evals, RAG, workflow automation, prompt engineering.
+
+
+## Curated additions (2026-12-26)
+
+Seven additional skills were reviewed and imported from [aicodedecode/awesome-muse-skills](https://github.com/aicodedecode/awesome-muse-skills), pinned to upstream commit `89322ddad41ddfe4ddcf2df9f62d092cd41b3fce`. Their source and MIT license notes are retained in each file; see [the import register](Muse/IMPORTS.md).
+
+| Skill | Focus |
+|---|---|
+| [`aeo-geo`](Muse/skills/aeo-geo/SKILL.md) | AI search visibility and citation-ready content |
+| [`accessibility-design-checker`](Muse/skills/accessibility-design-checker/SKILL.md) | Accessible UX and WCAG review |
+| [`ai-sdk-ui`](Muse/skills/ai-sdk-ui/SKILL.md) | Streaming AI chat interfaces |
+| [`business-analyst`](Muse/skills/business-analyst/SKILL.md) | Requirements and process analysis |
+| [`customer-success`](Muse/skills/customer-success/SKILL.md) | Onboarding and customer retention |
+| [`docker-pro`](Muse/skills/docker-pro/SKILL.md) | Docker and Compose engineering |
+| [`data-scientist`](Muse/skills/data-scientist/SKILL.md) | Data science workflow and model validation |
+
