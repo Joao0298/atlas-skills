@@ -224,3 +224,12 @@ A imagem local do executor skill-comply foi construída com bases fixadas por di
 - [Lock da imagem e dependências](docker/skill-comply/release-lock.json)
 
 Nenhuma chave API foi usada, nenhum cenário de agente foi executado e nenhuma skill foi ativada. A imagem não foi enviada a um registry. A próxima etapa depende de controles externos de egress e aprovação explícita de um fixture benigno.
+
+## NexIA Atlas OS
+
+- [Site publicado](https://nexia-atlas-os.bolt.host/)
+- [Catálogo](https://nexia-atlas-os.bolt.host/#catalogo)
+- [Estrutura e método](https://nexia-atlas-os.bolt.host/#estrutura-e-metodo)
+
+
+
