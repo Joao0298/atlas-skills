@@ -287,3 +287,12 @@ The controlled skill-comply runner now has a locally built Docker image, pinned 
 The offline fixture passed with non-root UID 10001, read-only root filesystem, no network, no added capabilities, no-new-privileges, bounded resources, and one writable workspace mount. The skill-comply test suite passed 53 tests. No API key was used and no skill workload was executed.
 
 The image is local and has not been pushed to a registry. Live model-backed execution remains blocked until external network egress controls are enforced and a single benign fixture is explicitly approved.
+
+## NexIA Atlas OS
+
+- [Published site](https://nexia-atlas-os.bolt.host/)
+- [Catalog](https://nexia-atlas-os.bolt.host/#catalogo)
+- [Structure and method](https://nexia-atlas-os.bolt.host/#estrutura-e-metodo)
+
+
+
