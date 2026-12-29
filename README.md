@@ -13,7 +13,7 @@
 | Claim | Evidence in this repository |
 |---|---|
 | **40 curated skills** | 40 canonical skills in [`Muse/skills/`](Muse/skills/) plus 1 compatibility alias = 41 active `SKILL.md` files. Machine-readable index: [`skills.json`](skills.json). |
-| **3,500-entry classified catalog** | 907 active + 2,593 archive = 3,500 classified entries. See the [catalog guide](Muse/catalog/README.md) and [classification report](Muse/catalog/CLASSIFICATION-REPORT.md). These are classified references, not 3,500 installed or curated skills. |
+| **3,500-entry classified catalog** | 907 original + 2,593 imported = 3,500 catalog files, heuristically classified (253 low-confidence; human review still required). See the [catalog guide](Muse/catalog/README.md) and [classification report](Muse/catalog/classification/classification-report.md). These are reference entries, not 3,500 installed or curated skills. |
 | **Human gates** | Human approval is required before publishing, sending, deleting, spending, changing access, or touching production data. See the [safety rules](#safety-rules). |
 | **License** | Atlas-authored material is [MIT](LICENSE). Imported or third-party material keeps its own license and attribution; check the source file before reuse. |
 
