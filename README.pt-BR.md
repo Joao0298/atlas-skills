@@ -4,6 +4,17 @@ O repositório principal é mantido em **inglês** para alcance internacional. E
 
 **Regra de uso:** abra o `SKILL.md`, leia inteiro, adapte os gates humanos ao seu contexto e teste em tarefa pequena antes de automatizar.
 
+## Evidências em resumo
+
+| Afirmação | Evidência neste repositório |
+|---|---|
+| **40 skills curadas** | 40 skills canônicas em [`Muse/skills/`](Muse/skills/) + 1 alias de compatibilidade = 41 arquivos `SKILL.md` ativos. Índice: [`skills.json`](skills.json). |
+| **Catálogo de 3.500 arquivos classificados** | 907 originais + 2.593 importados = 3.500 arquivos, classificados por heurística (253 com baixa confiança; revisão humana ainda necessária). Veja o [guia do catálogo](Muse/catalog/README.md) e o [relatório de classificação](Muse/catalog/classification/classification-report.md). São referências, não 3.500 skills instaladas ou curadas. |
+| **Gates humanos** | Aprovação humana antes de publicar, enviar, apagar, gastar, mudar acessos ou tocar dados de produção. Veja as [regras de segurança](README.md#safety-rules). |
+| **Licença** | Material autoral Atlas: [MIT](LICENSE). Material importado/de terceiros mantém licença e atribuição próprias; confira o arquivo de origem antes de reusar. |
+
+> As contagens descrevem conteúdo e classificação do repositório — não usuários, downloads, sucesso em execução ou resultados de negócio. Validação estática não é certificação de runtime. Veja [AUDIT.md](AUDIT.md): o escopo original (2026-08-10) cobriu 34 skills; adendos posteriores cobrem as adições.
+
 ## Pacote de especialização — 12 primeiras
 
 | # | Skill | Tradução prática | Área |
@@ -21,7 +32,7 @@ O repositório principal é mantido em **inglês** para alcance internacional. E
 | 11 | `supabase-postgres-best-practices` | PostgreSQL e Supabase | Banco de dados |
 | 12 | `writing-assistant` | Documentação técnica e profissional | Escrita |
 
-O Atlas mantém **40 skills ativas e um alias de compatibilidade** para a avaliação consolidada. Consulte a [auditoria do repositório](AUDIT.md) para escopo e limites da validação.
+O Atlas mantém **40 skills canônicas e um alias de compatibilidade (41 arquivos ativos)** para a avaliação consolidada. Consulte a [auditoria do repositório](AUDIT.md) para escopo e limites da validação.
 
 ## Catálogo completo traduzido
 
