@@ -1,12 +1,23 @@
 # Muse — Atlas Skills
 
-![Skill files](https://img.shields.io/badge/active--skill--files-41-0ea5e9)
+![Curated skills](https://img.shields.io/badge/curated--skills-40-0ea5e9)
 ![Language](https://img.shields.io/badge/repository-English-2563eb)
 ![Portuguese guide](https://img.shields.io/badge/guia-Portugu%C3%AAs-16a34a)
 ![PRs Welcome](https://img.shields.io/badge/PRs-welcome-f59e0b)
 ![Safety First](https://img.shields.io/badge/safety--first-human%20gates-7c3aed)
 
 **Portuguese-speaking builder. English-first repository. Human gates by design.**
+
+## Evidence at a glance
+
+| Claim | Evidence in this repository |
+|---|---|
+| **40 curated skills** | 40 canonical skills in [`Muse/skills/`](Muse/skills/) plus 1 compatibility alias = 41 active `SKILL.md` files. Machine-readable index: [`skills.json`](skills.json). |
+| **3,500-entry classified catalog** | 907 active + 2,593 archive = 3,500 classified entries. See the [catalog guide](Muse/catalog/README.md) and [classification report](Muse/catalog/CLASSIFICATION-REPORT.md). These are classified references, not 3,500 installed or curated skills. |
+| **Human gates** | Human approval is required before publishing, sending, deleting, spending, changing access, or touching production data. See the [safety rules](#safety-rules). |
+| **License** | Atlas-authored material is [MIT](LICENSE). Imported or third-party material keeps its own license and attribution; check the source file before reuse. |
+
+> These counts describe repository contents and classification only — not users, downloads, runtime success, or business results. Static validation is not runtime certification. See [AUDIT.md](AUDIT.md): its original 2026-08-10 scope covered 34 skills, and later addenda cover subsequent additions.
 
 Atlas Skills is a curated collection of portable `SKILL.md` procedures for Muse and compatible AI agents. It focuses on production agents, automation, security, data, and measurable business outcomes — not installing thousands of generic prompts.
 
